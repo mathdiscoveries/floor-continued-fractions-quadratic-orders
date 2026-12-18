@@ -1548,7 +1548,7 @@ lemma rectHyperbolic_no_rational_fixed {d : ℕ} (hd : 5 ≤ d) (z : RectElem) :
       nlinarith
 
 /-- Independent hyperbolic invariant trap strip for `d ≥ 5`: every point with
-`0 ≤ z.s < 1` and `-1/2 ≤ z.t < 0` has digit `-√(-d) = (0, -1)` and maps strictly inside
+`0 ≤ z.s < 1` and `-1/2 ≤ z.t < 0` has digit `-√(-d) = (0, -1)` and maps into
 the same strip under `rectStep d`. -/
 theorem rect_hyperbolic_strip_invariant (d : ℕ) (hd : 5 ≤ d) (z : RectElem)
     (hs0 : 0 ≤ z.s) (hs1 : z.s < 1) (ht0 : -1 / 2 ≤ z.t) (ht1 : z.t < 0) :

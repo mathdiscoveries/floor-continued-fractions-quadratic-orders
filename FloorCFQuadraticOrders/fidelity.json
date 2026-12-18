@@ -3,7 +3,7 @@
   "target": "FloorCFQuadraticOrders",
   "spec_module": "Challenge",
   "spec_sha256": "7a52bf9c959566eee51fa66d6ed0ded4105bc80507c39a0d7f337e0f904ffdf6",
-  "sources_sha256": "c1cd43819f8d22ac067035325571bda4751ffd637e752dedbaf813da9075db6b",
+  "sources_sha256": "d4c9901807a3e4b400ab509ba7f4d9dbd0b57481ebe67065e53b00d382de9de5",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",
@@ -377,5 +377,6 @@
       "kind": "division_operator",
       "justification": "Challenge L279–280 — Rational divisors 4 and 2(n+2) are positive even at n=0. The reduced denominator comparison is in ℕ."
     }
-  ]
+  ],
+  "shipped_source_files": 8
 }

@@ -3,18 +3,95 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
+      "path": "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean",
+      "source_sha256": "069f7107779090a5d4265313e2c929115eea5069801e47541e5a674b2465f5cb",
+      "source_lines": 1805,
+      "reader_sha256": "069f7107779090a5d4265313e2c929115eea5069801e47541e5a674b2465f5cb",
+      "reader_lines": 1805,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a8b55cd4b305a3727e8afc50b2200e47d0b511bd21ed8ea34d2daa977cb696cd",
+      "dossier_code_sha256": "ad77222465ac6cc7a35447464f249541ddbe68ea0d4583879b62dcd46bb9573e",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          168,
+          false,
+          "mod_doc"
+        ],
+        [
+          546,
+          false,
+          "decl_doc"
+        ],
+        [
+          569,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "mod_doc"
+        ],
+        [
+          1064,
+          false,
+          "decl_doc"
+        ],
+        [
+          1114,
+          false,
+          "decl_doc"
+        ],
+        [
+          1300,
+          false,
+          "decl_doc"
+        ],
+        [
+          1371,
+          false,
+          "mod_doc"
+        ],
+        [
+          1454,
+          false,
+          "decl_doc"
+        ],
+        [
+          1500,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "FloorCFQuadraticOrders/fidelity.json",
       "source_sha256": "756cf10eb2e142104b41cec0ed460d0a38781cc98c7310039fa5b974c99c59db",
       "source_lines": 426,
-      "reader_sha256": "23cfd9244e92c3204e90e6997ff5711b201793b099aace5f8e907fb65d2b0b47",
-      "reader_lines": 381,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "64925745b6d2c26869e252a6c190b57e29c26fa08bb39ee1ab5db2e589854e11",
+      "reader_lines": 382,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "FloorCFQuadraticOrders/receipt.json",
-      "source_sha256": "d4f266d5523a5b414fcca0b92e6af4a11d8e615fce32876ddb38da13f3388f26",
-      "source_lines": 3169,
-      "reader_sha256": "7018b8509d9b118b8e80195e7c132ca66c4428f62657db55032e0903b5bb6bf1",
+      "source_sha256": "74866587b6b570230832a4bc8eff6929ec8a0021c3d46dfee537c6f9e64c6b46",
+      "source_lines": 3179,
+      "reader_sha256": "f879d0640e4c30498d2ff82194cabca0d2628b93f4628976082375db59f27307",
       "reader_lines": 2771,
       "summary": "standalone reader metadata export"
     },
