@@ -23,4 +23,4 @@ The nine neighboring complex continued-fraction works below (distinct floor conv
 
 ## Novelty Statement
 
-Prior-work searches are logged in `../evidence/prior-work/searchlog.md` (covering Google Scholar, OEIS, arXiv, CORE, OpenAlex, and Semantic Scholar). Main claims and sub-claims were not found in the searches logged.
+Prior-work searches (Google Scholar, OEIS, arXiv, CORE, OpenAlex, and Semantic Scholar) are logged in the project research archive; that search log is not included in this package. Main claims and sub-claims were not found in the searches logged.

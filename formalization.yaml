@@ -123,7 +123,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems (statement-fidelity audit)"
-      tool_setup: "Statement-fidelity audit and backtranslation by AI systems disjoint from Lean specification authorship; specific AI model identities/versions are unrecorded in sanitized reader exports (where models is empty), and raw prompt/session transcripts are not stored in this archive."
+      tool_setup: "Statement-fidelity audit and backtranslation by AI systems; specific AI model identities/versions are unrecorded in sanitized reader exports (where models is empty), and raw prompt/session transcripts are not stored in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
