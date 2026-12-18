@@ -1,0 +1,194 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Floor Continued Fractions over Imaginary Quadratic Orders"
+  description: >-
+    Pure-kernel Lean 4 + Mathlib formalization establishing 7 main theorems,
+    7 supporting propositions, and 1 lemma (15 compared declarations) on
+    coordinate-floor continued fractions z -> 1/(z - floor(z)) over rectangular
+    imaginary quadratic orders Z[sqrt(-d)] (d >= 1) and oblique half-integral
+    orders Z[(-1 + sqrt(-(4c - 1)))/2] (c = 1, 2, 3). Proves that every
+    rectangular expansion either terminates in Z[sqrt(-d)] or eventually
+    produces only the constant digit -sqrt(-d), classifying all infinite orbits
+    into elliptic cycles of minimal periods 3, 4, and 6 (plus the fixed point
+    (1 - sqrt(-3))/2 at d = 3, with explicit infinite families of pairwise
+    disjoint cycles), parabolic trichotomy and convergence to -i at d = 4 (with
+    invariant half-strip and linear-denominator witness -i/2), and hyperbolic
+    convergence to i(sqrt(d - 4) - sqrt(d))/2 for d >= 5. In the oblique basis,
+    proves universal termination at discriminants -3 and -7 and verifies an
+    explicit non-terminating 6-cycle at discriminant -11. Zero sorry in verified
+    proofs and library modules, zero native_decide, standard axioms only.
+    https://mathdiscoveries.org/results/floor-continued-fractions-quadratic-orders
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.DS"]
+  msc2020: ["11A55", "11J70", "37P05"]
+
+sources:
+  - title: "Floor Continued Fractions over Imaginary Quadratic Orders"
+    authors:
+      - "Tyler B. Hughes"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/floor-continued-fractions-quadratic-orders"
+    relationship: other
+    author_endorsement: participated
+    note: >-
+      Original formalization establishing 7 main theorems, 7 supporting
+      propositions, and 1 lemma (15 compared declarations) in Lean 4 + Mathlib on
+      coordinate-floor continued fractions over rectangular imaginary quadratic
+      orders Z[sqrt(-d)] (d >= 1) and oblique half-integral orders
+      Z[(-1 + sqrt(-(4c - 1)))/2] (c = 1, 2, 3). AI systems generated and
+      checked this work. No human mathematician has yet refereed the proof.
+  - title: "Über die Entwicklung complexer Grössen in Kettenbrüche"
+    authors:
+      - "A. Hurwitz"
+    id: "https://doi.org/10.1007/BF02612324"
+    type: paper
+    location: "Acta Math. 11 (1887), 187-200, doi:10.1007/BF02612324"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Classical nearest-integer complex continued fractions over Gaussian
+      integers (bibliographic record verified via Crossref).
+  - title: "Continued fractions for complex numbers and values of binary quadratic forms"
+    authors:
+      - "S. G. Dani"
+      - "A. Nogueira"
+    id: "https://doi.org/10.1090/S0002-9947-2014-06003-0"
+    type: paper
+    location: "Trans. Amer. Math. Soc. 366(7) (2014), 3553-3583, doi:10.1090/S0002-9947-2014-06003-0, arXiv:1102.3754"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Systematic study of complex continued fraction algorithms and
+      convergence properties (arXiv:1102.3754 read in full).
+  - title: "A finiteness condition for complex continued fraction algorithms"
+    authors:
+      - "C. Kalle"
+      - "F. M. Sélley"
+      - "J. M. Thuswaldner"
+    id: "https://doi.org/10.1090/proc/17380"
+    type: paper
+    location: "Proc. Amer. Math. Soc. (2025), doi:10.1090/proc/17380, arXiv:2406.18689"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Finiteness criteria for complex continued fraction algorithms over
+      imaginary quadratic fields (arXiv:2406.18689 read in full).
+  - title: "On continued fraction maps associated with a submodule of O(sqrt(-3))"
+    authors:
+      - "H. Nakada"
+      - "R. Natsui"
+      - "M. Toyosumi"
+    id: "https://arxiv.org/abs/2503.16077"
+    type: paper
+    location: "arXiv:2503.16077 (2025)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Complex continued fraction maps associated with a submodule of
+      O(sqrt(-3)) (arXiv:2503.16077 read in full).
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Proved in Lean 4 + Mathlib with standard axioms only (zero sorry in
+    Solution.lean and the FloorCFQuadraticOrders library, zero native_decide).
+    Coverage by this package's Palomar comparison: all 7 main theorems, 7
+    supporting propositions, and 1 lemma (15 compared declarations) in
+    Challenge.lean are proved in Solution.lean and backed by
+    FloorCFQuadraticOrders/*.lean and FloorCFQuadraticOrders/Verify.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local and cloud Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus FloorCFQuadraticOrders/Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); specific AI model identities/versions are unrecorded in sanitized reader exports (where models is empty), and raw prompt/session transcripts are not stored in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and cloud build VM"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery and Lean 4 specification/proof formalization, while mechanical proof checking was performed by the Lean 4 kernel and independent Palomar Comparator verification runs after submission."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Statement-fidelity audit and backtranslation by AI systems disjoint from Lean specification authorship; specific AI model identities/versions are unrecorded in sanitized reader exports (where models is empty), and raw prompt/session transcripts are not stored in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud API"
+      prompting_notes: "Automated statement-fidelity review mapped the Lean 4 formal specifications against the informal claims."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus FloorCFQuadraticOrders/Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model identities/versions are unrecorded in sanitized reader exports (where models is empty), and raw prompt/session transcripts are not stored in this repository. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 15 compared declarations (7 main theorems, 7 supporting propositions, and 1 lemma)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Exposes 15 compared declarations (7 main theorems, 7 supporting
+    propositions, and 1 lemma) in Challenge.lean (which intentionally holds Palomar
+    Comparator sorry placeholders) proved in Solution.lean and the audited
+    FloorCFQuadraticOrders library modules listed in
+    FloorCFQuadraticOrders/Verify.lean (zero sorry in Solution.lean and the
+    audited library, zero native_decide, standard axioms only); comparator.json
+    restricts all 15 compared declarations to the standard axioms, and Palomar
+    submission and Comparator verification of Solution.lean against
+    Challenge.lean are pending. An automated statement-fidelity assessment
+    mapped the 15 formal Lean statements and trusted definitions against their
+    informal mathematical statements; the pinned
+    FloorCFQuadraticOrders/fidelity.json records the claim-mapping ledger and
+    hypothesis-satisfiability witness references backed by
+    FloorCFQuadraticOrders/Sanity.lean (internal auditor session entries and raw
+    verdicts are omitted from public exports). No human mathematician has yet
+    refereed the proof.
+
+alignment:
+  namespace: "FloorCFQuadraticOrders"
+  theorems:
+    - name: "rectToComplex_rectStep"
+      informal: "Under the canonical complex embedding s + t sqrt(d) i, every non-terminating step of rectStep d equals 1 / (z - floor(z))."
+    - name: "obliqueToComplex_obliqueStep"
+      informal: "Under the canonical complex embedding s + t (-1 + sqrt(4c - 1) i) / 2, every non-terminating step of obliqueStep c equals 1 / (z - floor(z))."
+    - name: "rectTerminates_of_real"
+      informal: "Every purely real rational point terminates in finitely many steps under rectOrbit d."
+    - name: "rect_eventually_constant_digit"
+      informal: "For every d >= 1 and every z in Q(sqrt(-d)), the rectangular floor continued fraction either terminates in Z[sqrt(-d)] or eventually produces only the constant digit -sqrt(-d)."
+    - name: "rect_elliptic_mobius_period"
+      informal: "Two-way periodicity characterization of the constant-digit Mobius map M_d(z) = 1 / (z + sqrt(-d)) for d = 1, 2, 3 excluding forward poles."
+    - name: "rect_elliptic_classification"
+      informal: "Complete elliptic classification for d = 1, 2, 3: termination, or constant-digit periodic tail of exact minimal period 3, 4, or 6 (or fixed point (1 - sqrt(-3))/2 at d = 3)."
+    - name: "rect_elliptic_infinitely_many_disjoint_cycles"
+      informal: "Explicit disjoint d = 1 3-cycles (3/4 - i/2 and 2/3 - i/2) and explicit 1-parameter rational families of pairwise disjoint cycles for d = 1, 2, 3."
+    - name: "rect_parabolic_half_strip_invariant"
+      informal: "Forward invariance of the parabolic half-strip Re(u) >= 0, Im(u) < -1 at d = 4."
+    - name: "rect_parabolic_d4_dichotomy"
+      informal: "Complete parabolic trichotomy at d = 4: termination, fixed point -i, or invariant half-strip entry with non-repeating explicit tail converging to -i."
+    - name: "rect_parabolic_linear_denom_witness"
+      informal: "Linear-denominator parabolic witness -i/2 at d = 4 (basis (1, 2i), coordinate <0, -1/4>) with explicit n-th iterate -(n + 1) i / (n + 2) (coordinate <0, -(n + 1)/(2(n + 2))>)."
+    - name: "rect_hyperbolic_strip_invariant"
+      informal: "Independent invariant trap strip 0 <= s < 1, -1/2 <= t < 0 for d >= 5."
+    - name: "rect_hyperbolic_convergence"
+      informal: "Non-rationality of fixed points, non-periodicity, and complex convergence to z* = i(sqrt(d - 4) - sqrt(d))/2 for d >= 5."
+    - name: "oblique_d7_universal_termination"
+      informal: "Universal termination for the oblique floor continued fraction over Z[(-1 + sqrt(-7))/2]."
+    - name: "oblique_d3_universal_termination"
+      informal: "Universal termination for the oblique floor continued fraction over Z[(-1 + sqrt(-3))/2]."
+    - name: "oblique_d11_six_cycle"
+      informal: "Explicit non-terminating 6-cycle at (-1 - 6 tau)/10 over Z[(-1 + sqrt(-11))/2]."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

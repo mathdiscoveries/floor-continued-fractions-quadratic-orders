@@ -1,0 +1,381 @@
+{
+  "schema_version": 2,
+  "target": "FloorCFQuadraticOrders",
+  "spec_module": "Challenge",
+  "spec_sha256": "7a52bf9c959566eee51fa66d6ed0ded4105bc80507c39a0d7f337e0f904ffdf6",
+  "sources_sha256": "c1cd43819f8d22ac067035325571bda4751ffd637e752dedbaf813da9075db6b",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 172,
+    "specification_definitions": 24,
+    "compared_theorems": 15,
+    "supporting": 157,
+    "claims_total": 15,
+    "claims_exact_in_lean": 15,
+    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, not every public declaration.",
+    "summary": "7/7 main + 8/8 supporting = 15/15 claims exact in Lean. Reviewed 32 specification flags."
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "id": "C1",
+      "lean_theorem": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+      "lean_statement_sha256": "3551a4f854b81395d9076eef9f6f44bb00f600f1604bd4eebc47c707f22c72d6",
+      "informal_statement": "**Rectangular complex embedding homomorphism:** For `d ≥ 1`, under `z = s + t √d · i ∈ ℂ`, every non-terminating step `rectStep d z = some z'` equals `1 / (z - (⌊s⌋ + ⌊t⌋ √d · i))` in `ℂ`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rectToComplex_rectStep_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C2",
+      "id": "C2",
+      "lean_theorem": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+      "lean_statement_sha256": "3d6c5794abf190434e085b291f6be814d8447d5cd30d311e4f153b1f94b441ad",
+      "informal_statement": "**Oblique complex embedding homomorphism:** For `c ≥ 1`, under `z = s + t (-1 + √(4c - 1) · i) / 2 ∈ ℂ`, every non-terminating step `obliqueStep c z = some z'` equals `1 / (z - (⌊s⌋ + ⌊t⌋ τ))` in `ℂ`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C3",
+      "id": "C3",
+      "lean_theorem": "FloorCFQuadraticOrders.rectTerminates_of_real",
+      "lean_statement_sha256": "c6f36f47776eeee61d1c0a1866b6ab6896920771f3371810b47ff168f57e6379",
+      "informal_statement": "**Real rational termination:** Every purely real rational point `z = s + 0 √(-d)` terminates in finitely many steps under `rectOrbit d` (Euclidean denominator descent).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C4",
+      "id": "C4",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_eventually_constant_digit",
+      "lean_statement_sha256": "6bef03cb1d942c47a92c7426dca79ebb1a31c6d141632157be9c084b93f5e264",
+      "informal_statement": "**Rectangular eventual constant digit `-√(-d)`:** For every integer `d ≥ 1` and every `z ∈ ℚ(√(-d))`, the coordinate-floor continued fraction over `ℤ[√(-d)]` either terminates in `ℤ[√(-d)]` or eventually produces only the constant digit `-√(-d)` (coordinate floor `(0, -1)`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rect_eventually_constant_digit_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C5",
+      "id": "C5",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_elliptic_mobius_period",
+      "lean_statement_sha256": "0b3d9494100f4365f97b403208242155e91af2730cf5af9a5640a81452facaef",
+      "informal_statement": "**Elliptic Möbius map periodicity (excluding poles):** For `M_d(z) = 1 / (z + √(-d))` with forward poles `-√(-d)` excluded, `d = 1` has exact minimal period `3` (no fixed point in `ℚ(i)`), `d = 2` has exact minimal period `4` (no period-1 or period-2 point in `ℚ(√(-2))`), and `d = 3` fixes exactly `±1/2 - √(-3)/2` while every other non-pole rational point has exact minimal period `6`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C6",
+      "id": "C6",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_elliptic_classification",
+      "lean_statement_sha256": "158cbbf50f1f6def5245097fed9da75715613e97c9d359efa756d8404a071ce3",
+      "informal_statement": "**Elliptic orbit classification (`d = 1, 2, 3`):** For each `d ∈ {1, 2, 3}` and every `z ∈ ℚ(√(-d))`, the rectangular floor continued fraction either terminates or enters a constant-`-√(-d)` tail that is periodic of exact minimal period `3` (`d = 1`), `4` (`d = 2`), or `6` (or the unique fixed point `(1 - √(-3))/2` for `d = 3`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C7",
+      "id": "C7",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles",
+      "lean_statement_sha256": "0587c4a9f7b56ddbe2a9f3d0e0ceeab9794f8d8a1d79133242018c8c57cd80fd",
+      "informal_statement": "**Infinitely many disjoint elliptic cycles (`d = 1, 2, 3`):** Explicit disjoint `d = 1` 3-cycles starting at `3/4 - i/2` and `2/3 - i/2`, together with explicit 1-parameter rational families of pairwise disjoint cycles of periods `3` (`d = 1`, `s ∈ (1/2, 3/4)`), `4` (`d = 2`, `s ∈ (3/4, 1)`), and `6` (`d = 3`, `s ∈ (1/2, 1)`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C8",
+      "id": "C8",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant",
+      "lean_statement_sha256": "37649b03003a9ba19de0aa95e023ac226f70f4efbda9a358b3367ce72b5c0ea3",
+      "informal_statement": "**Parabolic half-strip invariance (`d = 4`):** For `u = u.s + 2 u.t · i` with `u.s ≥ 0` and `u.t < -1/2` (`Re u ≥ 0, Im u < -1`), the point `-i + 1/u` has digit `-2i = (0, -1)` and maps under `rectStep 4` to `-i + 1/(u - i)`, staying inside the same half-strip.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C9",
+      "id": "C9",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy",
+      "lean_statement_sha256": "4ae763d353f5b4dc744e84710810b864ca9853192aaa0a5b9bc7190a66c58309",
+      "informal_statement": "**Parabolic trichotomy and explicit tail (`d = 4`):** Every `z ∈ ℚ(√(-4))` either terminates in `ℤ[2i]`, enters the fixed point `-i = ⟨0, -1/2⟩`, or enters the invariant half-strip `Re u ≥ 0, Im u < -1` with non-repeating explicit tail `z_{K+n} = -i + 1/(u - n i)` converging in `ℂ` to `-i`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C10",
+      "id": "C10",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness",
+      "lean_statement_sha256": "c9a22af45bbe029eee331a6e6746dc0484ef8f3081c0df6642a8b35ab6d9c3cf",
+      "informal_statement": "**Parabolic linear-denominator witness (`d = 4`):** Starting from `-i/2 = ⟨0, -1/4⟩`, the `n`-th iterate is `⟨0, -(n + 1)/(2(n + 2))⟩`, whose reduced denominator is at most `2(n + 2)` (linear rather than quadratic growth).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C11",
+      "id": "C11",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant",
+      "lean_statement_sha256": "73b73579f30b44d9ab8633be08d0c85c06f1390b44b6181c467ea345848a4bcf",
+      "informal_statement": "**Hyperbolic invariant trap strip (`d ≥ 5`):** For `d ≥ 5`, every point with `0 ≤ s < 1` and `-1/2 ≤ t < 0` has digit `-√(-d) = (0, -1)` and maps under `rectStep d` into the same strip.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C12",
+      "id": "C12",
+      "lean_theorem": "FloorCFQuadraticOrders.rect_hyperbolic_convergence",
+      "lean_statement_sha256": "c7f41ef91551f0eb56e66dd63168d7c3a57cfc17c4bbc01b3cb12407c9423558",
+      "informal_statement": "**Hyperbolic non-rationality and convergence (`d ≥ 5`):** For `d ≥ 5`, `M_d` has no fixed point in `ℚ(√(-d))`, and every `z ∈ ℚ(√(-d))` either terminates or enters a constant-`-√(-d)` tail of pairwise distinct iterates converging in `ℂ` to the quadratic attracting fixed point `z* = i (√(d - 4) - √d) / 2`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.rect_hyperbolic_convergence_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C13",
+      "id": "C13",
+      "lean_theorem": "FloorCFQuadraticOrders.oblique_d7_universal_termination",
+      "lean_statement_sha256": "3bb78725684d5ad818131df76fe751aa191501480e973a18f2d59da3ed496f4b",
+      "informal_statement": "**Oblique universal termination (`Δ = -7`):** For every `z ∈ ℚ(√(-7))`, the coordinate-floor continued fraction in the oblique basis `(1, (-1 + √(-7))/2)` (`c = 2`, `τ² = -τ - 2`) terminates in finitely many steps.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C14",
+      "id": "C14",
+      "lean_theorem": "FloorCFQuadraticOrders.oblique_d3_universal_termination",
+      "lean_statement_sha256": "b07af4f6618862b9bf48ed6cfd894494adbf1160a5c48cca2a02e20729b3dd88",
+      "informal_statement": "**Oblique comparison (`Δ = -3`):** For every `z ∈ ℚ(√(-3))`, the coordinate-floor continued fraction in the oblique basis `(1, (-1 + √(-3))/2)` (`c = 1`, `τ² = -τ - 1`) terminates in finitely many steps via strict norm descent `x² - x y + y² < 1` on `[0, 1)²`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C15",
+      "id": "C15",
+      "lean_theorem": "FloorCFQuadraticOrders.oblique_d11_six_cycle",
+      "lean_statement_sha256": "116d1e199b0580c9a89a89c0c1fc3d3dc201d2b36daed3b8dec454f4bbaef36a",
+      "informal_statement": "**Oblique sharpness counterexample (`Δ = -11`):** In the oblique basis `(1, (-1 + √(-11))/2)` (`c = 3`, `τ² = -τ - 3`), the point `(-1 - 6τ)/10 = ⟨-1/10, -3/5⟩` lies on an explicit non-terminating 6-cycle `⟨-1/10, -3/5⟩ → ⟨50/93, -40/93⟩ → ⟨-3/89, -53/89⟩ → ⟨25/46, -9/23⟩ → ⟨-2/33, -56/99⟩ → ⟨50/103, -43/103⟩ → ⟨-1/10, -3/5⟩`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq",
+      "kind": "shadows_library_name",
+      "justification": "Challenge L114 — Derived DecidableEq compares both rational fields of ObliqueElem. The helper is instance-qualified, with equality tests at Sanity 306–316."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq",
+      "kind": "shadows_library_name",
+      "justification": "Challenge L39 — RectElem derives fieldwise equality. Its qualified helper leaves library equality intact, tested at Sanity 294–304."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueInv",
+      "kind": "division_operator",
+      "justification": "Challenge L130 — Rational norm (s−t/2)²+(c−1/4)t² is positive for c≥1 off zero. Step 136 checks the remainder first. Zero norm at c=0 lies outside use."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueInv",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L130 — Both s and t in the numerator s−t are rational, allowing negative values."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueNorm",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L126 — The cross term is subtracted in ℚ with c cast to ℚ. Only the exponent is natural."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+      "kind": "division_operator",
+      "justification": "Challenge L156 — The entire complex numerator defining τ is divided by nonzero 2 in ℂ."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+      "kind": "junk_value_api",
+      "justification": "Challenge L156 — For c≥1 the real radicand is at least 3. At c=0 the root defaults to zero outside C2."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L156 — c is real before forming 4c−1, so even at zero subtraction remains signed."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+      "kind": "division_operator",
+      "justification": "Challenge L174–177 — Complex 2 is nonzero. Success and Im τ>0 make the embedded remainder nonzero before inversion."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+      "kind": "junk_value_api",
+      "justification": "Challenge L177 — hc gives 4c−1≥3 for the real square root in the digit."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L174–177 — Digit subtraction is complex and the radicand subtraction is real after coercion."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.oblique_d11_six_cycle",
+      "kind": "division_operator",
+      "justification": "Challenge L314–319 — All coordinates are rational with positive literal divisors 10, 5, 93, 89, 46, 23, 33, 99 and 103."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.parabolicPoint",
+      "kind": "division_operator",
+      "justification": "Challenge L101 — Half is rational. C8 and C9 keep t<−1/2 even after shifts, giving s²+4t²>1. The totalized value at zero is unused."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+      "kind": "division_operator",
+      "justification": "Challenge L92 — The signed real difference is divided by real 2 before casting to ℂ."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+      "kind": "junk_value_api",
+      "justification": "Challenge L92 — C12 has d≥5, so both radicands are positive. The default below 4 cannot affect the claim."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L92 — Both d−4 and the negative difference of roots are computed in ℝ."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectInv",
+      "kind": "division_operator",
+      "justification": "Challenge L55 — Rational norm is positive off zero for d≥1. Steps reject zero, C3 stays real, and C5 excludes the pole. At the pole the total map returns zero."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+      "kind": "division_operator",
+      "justification": "Challenge L97 — Real division by 2 preserves the sign of the negative root sum."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+      "kind": "junk_value_api",
+      "justification": "Challenge L97 — Both roots are real on the documented d≥5 domain. No compared type uses this auxiliary point."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L97 — The cast precedes d−4 and the negative sum is real throughout."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectToComplex",
+      "kind": "junk_value_api",
+      "justification": "Challenge L87 — A natural cast is nonnegative. At zero the embedding loses t, outside positive-parameter embedding claims."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+      "kind": "division_operator",
+      "justification": "Challenge L163–166 — The outer complex inverse applies to a nonzero remainder since the step succeeds and √d>0."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+      "kind": "junk_value_api",
+      "justification": "Challenge L166 — hd implies the real radicand d is at least 1."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L164 — Embedded value and evaluated digit are subtracted in ℂ."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_elliptic_classification",
+      "kind": "division_operator",
+      "justification": "Challenge L223 — The exceptional state uses exact signed rational halves with denominator 2."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles",
+      "kind": "division_operator",
+      "justification": "Challenge L231–252 — All displayed fractions use rational fields or rational bounds with positive literal divisors. Open endpoints remain exact."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_elliptic_mobius_period",
+      "kind": "division_operator",
+      "justification": "Challenge L202–203 — Both fixed points use rational ±1/2 and −1/2 with nonzero denominator."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant",
+      "kind": "division_operator",
+      "justification": "Challenge L285–288 — The inclusive lower t bound is rational −1/2 on both sides of the step."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy",
+      "kind": "division_operator",
+      "justification": "Challenge L267–270 — All halves use rational 2, including n/2 after casting n, retaining odd half-steps."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge L270 — The time shift subtracts a rational half-multiple from a rational t, with negative results allowed."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant",
+      "kind": "division_operator",
+      "justification": "Challenge L257–261 — The strict bound and translation both use the same rational half with divisor 2."
+    },
+    {
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness",
+      "kind": "division_operator",
+      "justification": "Challenge L279–280 — Rational divisors 4 and 2(n+2) are positive even at n=0. The reduced denominator comparison is in ℕ."
+    }
+  ]
+}

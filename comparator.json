@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FloorCFQuadraticOrders.rectToComplex_rectStep",
+    "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+    "FloorCFQuadraticOrders.rectTerminates_of_real",
+    "FloorCFQuadraticOrders.rect_eventually_constant_digit",
+    "FloorCFQuadraticOrders.rect_elliptic_mobius_period",
+    "FloorCFQuadraticOrders.rect_elliptic_classification",
+    "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles",
+    "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant",
+    "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy",
+    "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness",
+    "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant",
+    "FloorCFQuadraticOrders.rect_hyperbolic_convergence",
+    "FloorCFQuadraticOrders.oblique_d7_universal_termination",
+    "FloorCFQuadraticOrders.oblique_d3_universal_termination",
+    "FloorCFQuadraticOrders.oblique_d11_six_cycle"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

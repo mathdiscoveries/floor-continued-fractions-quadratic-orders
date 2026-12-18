@@ -1,0 +1,57 @@
+{
+  "title": "Floor Continued Fractions over Imaginary Quadratic Orders (Lean 4 Formalization)",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "description": "Pure-kernel Lean 4 formalization of coordinate-floor continued fractions z -> 1/(z - floor(z)) over rectangular imaginary quadratic orders Z[sqrt(-d)] (d >= 1) and oblique half-integral orders Z[(-1 + sqrt(-(4c - 1)))/2] (c = 1, 2, 3). Proves eventual constant digit -sqrt(-d) for all d >= 1, complete elliptic/parabolic/hyperbolic classification, universal termination at discriminants -3 and -7, and an explicit 6-cycle at discriminant -11. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "formalization",
+    "continued fractions",
+    "imaginary quadratic fields",
+    "dynamical systems",
+    "number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/floor-continued-fractions-quadratic-orders",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF02612324",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9947-2014-06003-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1102.3754",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/proc/17380",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2406.18689",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2503.16077",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

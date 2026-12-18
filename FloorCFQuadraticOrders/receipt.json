@@ -1,0 +1,2771 @@
+{
+  "status": "PASS",
+  "verify_file": "FloorCFQuadraticOrders/Verify.lean",
+  "print_axioms_statements": 172,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "shadows_library_name",
+      "declaration": "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq",
+      "details": [
+        "decEq"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "shadows_library_name",
+      "declaration": "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq",
+      "details": [
+        "decEq"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 130,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.obliqueInv",
+      "snippet": "⟨(z.s - z.t) / obliqueNorm c z, -z.t / obliqueNorm c z⟩",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 130,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.obliqueInv",
+      "snippet": "⟨(z.s - z.t) / obliqueNorm c z, -z.t / obliqueNorm c z⟩",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 126,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.obliqueNorm",
+      "snippet": "z.s ^ 2 - z.s * z.t + (c : ℚ) * z.t ^ 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 156,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+      "snippet": "(z.s : ℂ) + (z.t : ℂ) * (((-1 : ℂ) + (Real.sqrt (4 * (c : ℝ) - 1) : ℂ) * Complex.I) / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 156,
+      "kind": "junk_value_api",
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+      "api": "Real.sqrt",
+      "snippet": "(z.s : ℂ) + (z.t : ℂ) * (((-1 : ℂ) + (Real.sqrt (4 * (c : ℝ) - 1) : ℂ) * Complex.I) / 2)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 156,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+      "snippet": "(z.s : ℂ) + (z.t : ℂ) * (((-1 : ℂ) + (Real.sqrt (4 * (c : ℝ) - 1) : ℂ) * Complex.I) / 2)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 177,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+      "snippet": "(((-1 : ℂ) + (Real.sqrt (4 * (c : ℝ) - 1) : ℂ) * Complex.I) / 2)))⁻¹",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex",
+        "Inv.inv",
+        "Inv.inv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 177,
+      "kind": "junk_value_api",
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+      "api": "Real.sqrt",
+      "snippet": "(((-1 : ℂ) + (Real.sqrt (4 * (c : ℝ) - 1) : ℂ) * Complex.I) / 2)))⁻¹",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 174,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+      "snippet": "(obliqueToComplex c z -",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 314,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.oblique_d11_six_cycle",
+      "snippet": "let z0 : ObliqueElem := ⟨-1 / 10, -3 / 5⟩",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 101,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.parabolicPoint",
+      "snippet": "⟨u.s / rectNorm 4 u, -1 / 2 - u.t / rectNorm 4 u⟩",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 92,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+      "snippet": "(((Real.sqrt ((d : ℝ) - 4) - Real.sqrt (d : ℝ)) / 2 : ℝ) : ℂ) * Complex.I",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 92,
+      "kind": "junk_value_api",
+      "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+      "api": "Real.sqrt",
+      "snippet": "(((Real.sqrt ((d : ℝ) - 4) - Real.sqrt (d : ℝ)) / 2 : ℝ) : ℂ) * Complex.I",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 92,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+      "snippet": "(((Real.sqrt ((d : ℝ) - 4) - Real.sqrt (d : ℝ)) / 2 : ℝ) : ℂ) * Complex.I",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 55,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rectInv",
+      "snippet": "⟨z.s / rectNorm d z, -z.t / rectNorm d z⟩",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 97,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+      "snippet": "(((-Real.sqrt ((d : ℝ) - 4) - Real.sqrt (d : ℝ)) / 2 : ℝ) : ℂ) * Complex.I",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 97,
+      "kind": "junk_value_api",
+      "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+      "api": "Real.sqrt",
+      "snippet": "(((-Real.sqrt ((d : ℝ) - 4) - Real.sqrt (d : ℝ)) / 2 : ℝ) : ℂ) * Complex.I",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 97,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+      "snippet": "(((-Real.sqrt ((d : ℝ) - 4) - Real.sqrt (d : ℝ)) / 2 : ℝ) : ℂ) * Complex.I",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "junk_value_api",
+      "declaration": "FloorCFQuadraticOrders.rectToComplex",
+      "api": "Real.sqrt",
+      "snippet": "(z.s : ℂ) + (z.t : ℂ) * ((Real.sqrt (d : ℝ) : ℂ) * Complex.I)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Complex"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 166,
+      "kind": "junk_value_api",
+      "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+      "api": "Real.sqrt",
+      "snippet": "((rectFloor z).2 : ℂ) * ((Real.sqrt (d : ℝ) : ℂ) * Complex.I)))⁻¹",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 164,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+      "snippet": "(rectToComplex d z -",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 223,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rect_elliptic_classification",
+      "snippet": "((w = ⟨1 / 2, -1 / 2⟩ ∧ rectTailStep 3 w = w) ∨",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 231,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles",
+      "snippet": "(rectOrbit 1 ⟨3 / 4, -1 / 2⟩ 1 = some ⟨12 / 13, -8 / 13⟩ ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 202,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rect_elliptic_mobius_period",
+      "snippet": "(rectTailStep 3 z = z ↔ z = ⟨1 / 2, -1 / 2⟩ ∨ z = ⟨-1 / 2, -1 / 2⟩) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 285,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant",
+      "snippet": "(hs0 : 0 ≤ z.s) (hs1 : z.s < 1) (ht0 : -1 / 2 ≤ z.t) (ht1 : z.t < 0) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 267,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy",
+      "snippet": "(∃ N : ℕ, ∀ n ≥ N, rectOrbit 4 z n = some ⟨0, -1 / 2⟩) ∨",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 270,
+      "kind": "nat_truncating_sub",
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy",
+      "snippet": "(∀ n : ℕ, rectOrbit 4 z (K + n) = some (parabolicPoint ⟨u.s, u.t - (n : ℚ) / 2⟩)) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 257,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant",
+      "snippet": "theorem rect_parabolic_half_strip_invariant (u : RectElem) (hs : 0 ≤ u.s) (ht : u.t < -1 / 2) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 279,
+      "kind": "division_operator",
+      "declaration": "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness",
+      "snippet": "rectOrbit 4 ⟨0, -1 / 4⟩ n = some ⟨0, -((n + 1 : ℚ) / (2 * (n + 2)))⟩ ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 15,
+    "exact_lean_claims": 15,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 15,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "FloorCFQuadraticOrders",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "FloorCFQuadraticOrders/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "c1cd43819f8d22ac067035325571bda4751ffd637e752dedbaf813da9075db6b",
+  "per_file_sha256": {
+    "FloorCFQuadraticOrders.lean": "cc0ead240647d23d776f3799734980c6c5425da856d392439331e0ab47bacbd1",
+    "FloorCFQuadraticOrders/ComplexEmbedding.lean": "b5e77bf00b2ca51532f6a643262116d45079a5348fa86d10b78ccb07abf5dc89",
+    "FloorCFQuadraticOrders/Defs.lean": "428d8c990e7c85ddcfde609696ff3bb6154b114d270254a8eff87928c78dfdb6",
+    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": "a8b55cd4b305a3727e8afc50b2200e47d0b511bd21ed8ea34d2daa977cb696cd",
+    "FloorCFQuadraticOrders/ObliqueDescent.lean": "3ebadf3ffe94bdc361c5ea9fd7dd2d9053d36c0b30152a7ba2ad5d577f98e7d9",
+    "FloorCFQuadraticOrders/RectDescent.lean": "0a3ef7c66f50b961e384bf695c35890277762d10c103835f5df27593946cae09",
+    "FloorCFQuadraticOrders/Sanity.lean": "07bc91ca2565f4fd208d88947af7fdf7f1911b777de085b5634585769484b85b",
+    "FloorCFQuadraticOrders/Verify.lean": "a486bb29a4ca2005d14f5ad35993e780bf99dd281090ef0772ebaa661a930480"
+  },
+  "inputs_sha256": {
+    "FloorCFQuadraticOrders/Verify.lean": "a486bb29a4ca2005d14f5ad35993e780bf99dd281090ef0772ebaa661a930480",
+    "FloorCFQuadraticOrders.lean": "cc0ead240647d23d776f3799734980c6c5425da856d392439331e0ab47bacbd1",
+    "FloorCFQuadraticOrders/ComplexEmbedding.lean": "b5e77bf00b2ca51532f6a643262116d45079a5348fa86d10b78ccb07abf5dc89",
+    "FloorCFQuadraticOrders/Defs.lean": "428d8c990e7c85ddcfde609696ff3bb6154b114d270254a8eff87928c78dfdb6",
+    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": "a8b55cd4b305a3727e8afc50b2200e47d0b511bd21ed8ea34d2daa977cb696cd",
+    "FloorCFQuadraticOrders/ObliqueDescent.lean": "3ebadf3ffe94bdc361c5ea9fd7dd2d9053d36c0b30152a7ba2ad5d577f98e7d9",
+    "FloorCFQuadraticOrders/RectDescent.lean": "0a3ef7c66f50b961e384bf695c35890277762d10c103835f5df27593946cae09",
+    "FloorCFQuadraticOrders/Sanity.lean": "07bc91ca2565f4fd208d88947af7fdf7f1911b777de085b5634585769484b85b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "37bf80cc39e83874f62b3d1f7283bea89a42115c19c187c18fde1257f0477f19"
+  },
+  "per_file_code_signatures": {
+    "FloorCFQuadraticOrders.lean": {
+      "code_sha256": "904a6c3452d9f6c08d9903bb7852cec06ffdd2f9060881e4330775288acf0399",
+      "code_lines": 7,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/ComplexEmbedding.lean": {
+      "code_sha256": "144cdb99548239b52a5aba65974dfdf4893505110c5b36e53ad5ed05facfda05",
+      "code_lines": 187,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/Defs.lean": {
+      "code_sha256": "420497c83e383a7dc9ed93ee9403a6a43f993e09dbdb5f8d6a69cd22c7ba3da9",
+      "code_lines": 70,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "mod_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": {
+      "code_sha256": "ad77222465ac6cc7a35447464f249541ddbe68ea0d4583879b62dcd46bb9573e",
+      "code_lines": 1700,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          168,
+          false,
+          "mod_doc"
+        ],
+        [
+          546,
+          false,
+          "decl_doc"
+        ],
+        [
+          569,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "mod_doc"
+        ],
+        [
+          1064,
+          false,
+          "decl_doc"
+        ],
+        [
+          1114,
+          false,
+          "decl_doc"
+        ],
+        [
+          1300,
+          false,
+          "decl_doc"
+        ],
+        [
+          1371,
+          false,
+          "mod_doc"
+        ],
+        [
+          1454,
+          false,
+          "decl_doc"
+        ],
+        [
+          1500,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/ObliqueDescent.lean": {
+      "code_sha256": "293d607f2b328b8ba7624746c9483886834304f91ee0719e0b2272bec2d775d6",
+      "code_lines": 817,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "mod_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "mod_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          681,
+          false,
+          "mod_doc"
+        ],
+        [
+          681,
+          false,
+          "decl_doc"
+        ],
+        [
+          733,
+          false,
+          "mod_doc"
+        ],
+        [
+          733,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/RectDescent.lean": {
+      "code_sha256": "66382d71654214878df174a413122febb114d006368ae1b491b08da5cd33d8f7",
+      "code_lines": 608,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/Sanity.lean": {
+      "code_sha256": "7a9d44df8b6b2cd4b604fc267d6468452a600c2a1e96f7f46e77f54152aef23e",
+      "code_lines": 228,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/Verify.lean": {
+      "code_sha256": "439cd627b6ec7201e274e213340959a8283ae9544405395e7d504e57b719661b",
+      "code_lines": 174,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "37bf80cc39e83874f62b3d1f7283bea89a42115c19c187c18fde1257f0477f19",
+    "lakefile.toml": "302295868cb7a60b73a7a84d700c623910b6f0068ed86d1b567fb5d2bc274e5a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "FloorCFQuadraticOrders.sanity_obliqueInv_pos",
+      "FloorCFQuadraticOrders.rectTerminates_of_real_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectNorm_pos",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_pos",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectTailStep_pos",
+      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_neg",
+      "FloorCFQuadraticOrders.sanity_rectStep_ne_none",
+      "FloorCFQuadraticOrders.sanity_rectInv_pos",
+      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_pos",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_pos",
+      "FloorCFQuadraticOrders.sanity_rectStep_pos",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_neg",
+      "FloorCFQuadraticOrders.sanity_parabolicPoint_neg",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_pos",
+      "FloorCFQuadraticOrders.sanity_rectStep_neg",
+      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_pos",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectToComplex_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueNorm_neg",
+      "FloorCFQuadraticOrders.sanity_rectRepelPoint_neg",
+      "FloorCFQuadraticOrders.sanity_rectAttractPoint_pos",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectFrac_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueFloor_neg",
+      "FloorCFQuadraticOrders.sanity_rectInv_neg",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_ne_none",
+      "FloorCFQuadraticOrders.sanity_rectRepelPoint_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_neg",
+      "FloorCFQuadraticOrders.sanity_rectFloor_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_pos",
+      "FloorCFQuadraticOrders.sanity_RectTerminates_pos",
+      "FloorCFQuadraticOrders.sanity_rectTailStep_neg",
+      "FloorCFQuadraticOrders.sanity_rectAttractPoint_neg",
+      "FloorCFQuadraticOrders.sanity_RectTerminates_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueToComplex_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueInv_neg",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep_nonvacuous",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectNorm_neg",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_obliqueNorm_pos",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueFloor_pos",
+      "FloorCFQuadraticOrders.sanity_rectFloor_pos",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_ne_none",
+      "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness_nonvacuous",
+      "FloorCFQuadraticOrders.rectToComplex_rectStep_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectToComplex_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueToComplex_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueFrac_pos",
+      "FloorCFQuadraticOrders.sanity_RectInfinite_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_pos",
+      "FloorCFQuadraticOrders.sanity_parabolicPoint_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueFrac_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_ne_none",
+      "FloorCFQuadraticOrders.sanity_rectFrac_neg",
+      "FloorCFQuadraticOrders.sanity_RectInfinite_neg",
+      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_neg"
+    ],
+    "nonvacuous_witnesses": 11,
+    "positive_tests": 25,
+    "negative_tests": 22,
+    "errors": []
+  },
+  "declarations_verified": 172,
+  "axioms_stdout_sha256": "034953e418224121fa93ab8e6dddecdfe7657d73f134c35a5e3cf7438f221dcf",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "FloorCFQuadraticOrders.ObliqueElem": "Type",
+      "FloorCFQuadraticOrders.RectElem": "Type",
+      "FloorCFQuadraticOrders.obliqueInitPair": "FloorCFQuadraticOrders.ObliqueElem → Prod (Prod Int Int) (Prod Int Int)",
+      "FloorCFQuadraticOrders.obliqueIntMul": "Nat → Prod Int Int → Prod Int Int → Prod Int Int",
+      "FloorCFQuadraticOrders.obliqueIntNumS": "Nat → Prod Int Int → Prod Int Int → Int",
+      "FloorCFQuadraticOrders.obliqueIntNumT": "Prod Int Int → Prod Int Int → Int",
+      "FloorCFQuadraticOrders.rectInitPair": "FloorCFQuadraticOrders.RectElem → Prod (Prod Int Int) (Prod Int Int)",
+      "FloorCFQuadraticOrders.rectIntMul": "Nat → Prod Int Int → Prod Int Int → Prod Int Int",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness_nonvacuous": "Exists fun n => True",
+      "FloorCFQuadraticOrders.ObliqueElem.ext": "∀ {a b : FloorCFQuadraticOrders.ObliqueElem}, Eq a.s b.s → Eq a.t b.t → Eq a b",
+      "FloorCFQuadraticOrders.ObliqueInfinite": "Nat → FloorCFQuadraticOrders.ObliqueElem → Prop",
+      "FloorCFQuadraticOrders.ObliqueTerminates": "Nat → FloorCFQuadraticOrders.ObliqueElem → Prop",
+      "FloorCFQuadraticOrders.RectElem.ext": "∀ {a b : FloorCFQuadraticOrders.RectElem}, Eq a.s b.s → Eq a.t b.t → Eq a b",
+      "FloorCFQuadraticOrders.RectInfinite": "Nat → FloorCFQuadraticOrders.RectElem → Prop",
+      "FloorCFQuadraticOrders.RectTerminates": "Nat → FloorCFQuadraticOrders.RectElem → Prop",
+      "FloorCFQuadraticOrders.exists_const_tail_of_antitone_nat": "∀ (k : Nat) (f : Nat → Nat),   instLENat.le (f 0) k →     (∀ (n : Nat), instLENat.le (f (instHAdd.hAdd n 1)) (f n)) →       Exists fun N => ∀ (n : Nat), GE.ge n N → Eq (f (instHAdd.hAdd n 1)) (f n)",
+      "FloorCFQuadraticOrders.not_rat_sq_eq_d_mul_d_sub_four": "∀ {d : Nat}, instLENat.le 5 d → ∀ (q : Rat), Ne (instHPow.hPow q 2) (instHMul.hMul d.cast (instHSub.hSub d.cast 4))",
+      "FloorCFQuadraticOrders.not_rat_sq_eq_three": "∀ (q : Rat), Ne (instHPow.hPow q 2) 3",
+      "FloorCFQuadraticOrders.not_rat_sq_eq_two": "∀ (q : Rat), Ne (instHPow.hPow q 2) 2",
+      "FloorCFQuadraticOrders.obliqueFloor": "FloorCFQuadraticOrders.ObliqueElem → Prod Int Int",
+      "FloorCFQuadraticOrders.obliqueFrac": "FloorCFQuadraticOrders.ObliqueElem → FloorCFQuadraticOrders.ObliqueElem",
+      "FloorCFQuadraticOrders.obliqueFrac_bounds": "∀ (z : FloorCFQuadraticOrders.ObliqueElem),   And (Rat.instLE.le 0 (FloorCFQuadraticOrders.obliqueFrac z).s)     (And (Rat.instLT.lt (FloorCFQuadraticOrders.obliqueFrac z).s 1)       (And (Rat.instLE.le 0 (FloorCFQuadraticOrders.obliqueFrac z).t)         (Rat.instLT.lt (FloorCFQuadraticOrders.obliqueFrac z).t 1)))",
+      "FloorCFQuadraticOrders.obliqueIntDiv": "Nat → Prod Int Int → Prod Int Int → FloorCFQuadraticOrders.ObliqueElem",
+      "FloorCFQuadraticOrders.obliqueIntDiv_init": "∀ (c : Nat) (z : FloorCFQuadraticOrders.ObliqueElem),   Eq     (FloorCFQuadraticOrders.obliqueIntDiv c (FloorCFQuadraticOrders.obliqueInitPair z).fst       (FloorCFQuadraticOrders.obliqueInitPair z).snd)     z",
+      "FloorCFQuadraticOrders.obliqueIntDiv_norm_identity": "∀ (c : Nat) (A B : Prod Int Int),   Ne (FloorCFQuadraticOrders.obliqueIntNorm c B) 0 →     Eq       (instHMul.hMul (FloorCFQuadraticOrders.obliqueIntNorm c B).cast         (FloorCFQuadraticOrders.obliqueNorm c (FloorCFQuadraticOrders.obliqueIntDiv c A B)))       (FloorCFQuadraticOrders.obliqueIntNorm c A).cast",
+      "FloorCFQuadraticOrders.obliqueIntNorm": "Nat → Prod Int Int → Int",
+      "FloorCFQuadraticOrders.obliqueIntNorm_init_pos": "∀ (c : Nat) (z : FloorCFQuadraticOrders.ObliqueElem),   Int.instLTInt.lt 0 (FloorCFQuadraticOrders.obliqueIntNorm c (FloorCFQuadraticOrders.obliqueInitPair z).snd)",
+      "FloorCFQuadraticOrders.obliqueInv": "Nat → FloorCFQuadraticOrders.ObliqueElem → FloorCFQuadraticOrders.ObliqueElem",
+      "FloorCFQuadraticOrders.obliqueInv_inv": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {z : FloorCFQuadraticOrders.ObliqueElem},       Ne z { s := 0, t := 0 } → Eq (FloorCFQuadraticOrders.obliqueInv c (FloorCFQuadraticOrders.obliqueInv c z)) z",
+      "FloorCFQuadraticOrders.obliqueNorm": "Nat → FloorCFQuadraticOrders.ObliqueElem → Rat",
+      "FloorCFQuadraticOrders.obliqueNorm_obliqueInv": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {z : FloorCFQuadraticOrders.ObliqueElem},       Ne z { s := 0, t := 0 } →         Eq (FloorCFQuadraticOrders.obliqueNorm c (FloorCFQuadraticOrders.obliqueInv c z))           (Rat.instInv.inv (FloorCFQuadraticOrders.obliqueNorm c z))",
+      "FloorCFQuadraticOrders.obliqueNorm_pos": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {z : FloorCFQuadraticOrders.ObliqueElem},       Ne z { s := 0, t := 0 } → Rat.instLT.lt 0 (FloorCFQuadraticOrders.obliqueNorm c z)",
+      "FloorCFQuadraticOrders.obliqueOrbit": "Nat → FloorCFQuadraticOrders.ObliqueElem → Nat → Option FloorCFQuadraticOrders.ObliqueElem",
+      "FloorCFQuadraticOrders.obliqueOrbit_add": "∀ (c : Nat) (z : FloorCFQuadraticOrders.ObliqueElem) (m n : Nat),   Eq (FloorCFQuadraticOrders.obliqueOrbit c z (instHAdd.hAdd m n))     (FloorCFQuadraticOrders.obliqueOrbit_add.match_1 (fun x => Option FloorCFQuadraticOrders.ObliqueElem)       (FloorCFQuadraticOrders.obliqueOrbit c z m) (fun _ => Option.none) fun w =>       FloorCFQuadraticOrders.obliqueOrbit c w n)",
+      "FloorCFQuadraticOrders.obliquePairSeq": "Nat → FloorCFQuadraticOrders.ObliqueElem → Nat → Prod (Prod Int Int) (Prod Int Int)",
+      "FloorCFQuadraticOrders.obliquePairSeq_infinite_inv": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {z₀ : FloorCFQuadraticOrders.ObliqueElem},       FloorCFQuadraticOrders.ObliqueInfinite c z₀ →         ∀ (n : Nat),           have p := FloorCFQuadraticOrders.obliquePairSeq c z₀ n;           And (Int.instLTInt.lt 0 (FloorCFQuadraticOrders.obliqueIntNorm c p.snd))             (Eq (FloorCFQuadraticOrders.obliqueOrbit c z₀ n)               (Option.some (FloorCFQuadraticOrders.obliqueIntDiv c p.fst p.snd)))",
+      "FloorCFQuadraticOrders.obliquePairStep": "Nat → Prod (Prod Int Int) (Prod Int Int) → Prod (Prod Int Int) (Prod Int Int)",
+      "FloorCFQuadraticOrders.obliquePairStep_props": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {A B : Prod Int Int},       Int.instLTInt.lt 0 (FloorCFQuadraticOrders.obliqueIntNorm c B) →         Ne (FloorCFQuadraticOrders.obliqueFrac (FloorCFQuadraticOrders.obliqueIntDiv c A B)) { s := 0, t := 0 } →           have p' := FloorCFQuadraticOrders.obliquePairStep c { fst := A, snd := B };           And (Int.instLTInt.lt 0 (FloorCFQuadraticOrders.obliqueIntNorm c p'.snd))             (And               (Eq (FloorCFQuadraticOrders.obliqueIntNorm c p'.snd).cast                 (instHMul.hMul (FloorCFQuadraticOrders.obliqueIntNorm c B).cast                   (FloorCFQuadraticOrders.obliqueNorm c                     (FloorCFQuadraticOrders.obliqueFrac (FloorCFQuadraticOrders.obliqueIntDiv c A B)))))               (Eq (FloorCFQuadraticOrders.obliqueIntDiv c p'.fst p'.snd)                 (FloorCFQuadraticOrders.obliqueInv c                   (FloorCFQuadraticOrders.obliqueFrac (FloorCFQuadraticOrders.obliqueIntDiv c A B)))))",
+      "FloorCFQuadraticOrders.obliquePotentialF": "FloorCFQuadraticOrders.ObliqueElem → Rat",
+      "FloorCFQuadraticOrders.obliquePotentialF_conj_nonpos": "∀ {x y : Rat},   Rat.instLE.le 0 x →     Rat.instLT.lt x 1 →       Rat.instLE.le 0 y →         Rat.instLT.lt y 1 →           Rat.instLE.le (FloorCFQuadraticOrders.obliquePotentialF { s := instHSub.hSub x y, t := Rat.instNeg.neg y }) 0",
+      "FloorCFQuadraticOrders.obliqueStep": "Nat → FloorCFQuadraticOrders.ObliqueElem → Option FloorCFQuadraticOrders.ObliqueElem",
+      "FloorCFQuadraticOrders.obliqueTerminates_iff_not_infinite": "∀ (c : Nat) (z : FloorCFQuadraticOrders.ObliqueElem),   Iff (FloorCFQuadraticOrders.ObliqueTerminates c z) (Not (FloorCFQuadraticOrders.ObliqueInfinite c z))",
+      "FloorCFQuadraticOrders.obliqueTerminates_of_real": "∀ (c : Nat) (s : Rat), FloorCFQuadraticOrders.ObliqueTerminates c { s := s, t := 0 }",
+      "FloorCFQuadraticOrders.obliqueTerminates_of_real_aux": "∀ (c q : Nat) (s : Rat), instLENat.le s.den q → FloorCFQuadraticOrders.ObliqueTerminates c { s := s, t := 0 }",
+      "FloorCFQuadraticOrders.obliqueToComplex": "Nat → FloorCFQuadraticOrders.ObliqueElem → Complex",
+      "FloorCFQuadraticOrders.obliqueToComplex_ne_zero": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {z : FloorCFQuadraticOrders.ObliqueElem},       Ne z { s := 0, t := 0 } → Ne (FloorCFQuadraticOrders.obliqueToComplex c z) 0",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueInv": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {z : FloorCFQuadraticOrders.ObliqueElem},       Ne z { s := 0, t := 0 } →         Eq (FloorCFQuadraticOrders.obliqueToComplex c (FloorCFQuadraticOrders.obliqueInv c z))           (Complex.instInv.inv (FloorCFQuadraticOrders.obliqueToComplex c z))",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep": "∀ {c : Nat},   instLENat.le 1 c →     ∀ {z z' : FloorCFQuadraticOrders.ObliqueElem},       Eq (FloorCFQuadraticOrders.obliqueStep c z) (Option.some z') →         Eq (FloorCFQuadraticOrders.obliqueToComplex c z')           (Complex.instInv.inv             (instHSub.hSub (FloorCFQuadraticOrders.obliqueToComplex c z)               (instHAdd.hAdd (FloorCFQuadraticOrders.obliqueFloor z).fst.cast                 (instHMul.hMul (FloorCFQuadraticOrders.obliqueFloor z).snd.cast                   (instHDiv.hDiv                     (instHAdd.hAdd (-1)                       (instHMul.hMul (Complex.ofReal (instHSub.hSub (instHMul.hMul 4 c.cast) 1).sqrt) Complex.I))                     2)))))",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep_nonvacuous": "Exists fun c => Exists fun x => Exists fun z => Exists fun z' => Exists fun x => True",
+      "FloorCFQuadraticOrders.oblique_d11_six_cycle": "have z0 := { s := -1 / 10, t := -3 / 5 }; And (Eq (FloorCFQuadraticOrders.obliqueOrbit 3 z0 1) (Option.some { s := 50 / 93, t := -40 / 93 }))   (And (Eq (FloorCFQuadraticOrders.obliqueOrbit 3 z0 2) (Option.some { s := -3 / 89, t := -53 / 89 }))     (And (Eq (FloorCFQuadraticOrders.obliqueOrbit 3 z0 3) (Option.some { s := 25 / 46, t := -9 / 23 }))       (And (Eq (FloorCFQuadraticOrders.obliqueOrbit 3 z0 4) (Option.some { s := -2 / 33, t := -56 / 99 }))         (And (Eq (FloorCFQuadraticOrders.obliqueOrbit 3 z0 5) (Option.some { s := 50 / 103, t := -43 / 103 }))           (And (Eq (FloorCFQuadraticOrders.obliqueOrbit 3 z0 6) (Option.some z0))             (And (∀ (k : Nat), Eq (FloorCFQuadraticOrders.obliqueOrbit 3 z0 (instHMul.hMul 6 k)) (Option.some z0))               (Not (FloorCFQuadraticOrders.ObliqueTerminates 3 z0))))))))",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination": "∀ (z₀ : FloorCFQuadraticOrders.ObliqueElem), FloorCFQuadraticOrders.ObliqueTerminates 1 z₀",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous": "Exists fun z₀ => True",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination": "∀ (z₀ : FloorCFQuadraticOrders.ObliqueElem), FloorCFQuadraticOrders.ObliqueTerminates 2 z₀",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous": "Exists fun z₀ => True",
+      "FloorCFQuadraticOrders.one_add_obliquePotentialF_ge": "∀ (z : FloorCFQuadraticOrders.ObliqueElem),   Rat.instLE.le (3 / 7) (instHAdd.hAdd 1 (FloorCFQuadraticOrders.obliquePotentialF z))",
+      "FloorCFQuadraticOrders.parabolicPoint": "FloorCFQuadraticOrders.RectElem → FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rat_inv_fract_den_lt": "∀ (s : Rat),   Ne (instHSub.hSub s (Int.floor s).cast) 0 →     instLTNat.lt (Rat.instInv.inv (instHSub.hSub s (Int.floor s).cast)).den s.den",
+      "FloorCFQuadraticOrders.rat_sq_eq_int_implies_int_sq": "∀ {q : Rat} {m : Int}, Eq (instHPow.hPow q 2) m.cast → Exists fun k => Eq (instHPow.hPow k 2) m",
+      "FloorCFQuadraticOrders.rectAttractPoint": "Nat → Complex",
+      "FloorCFQuadraticOrders.rectFloor": "FloorCFQuadraticOrders.RectElem → Prod Int Int",
+      "FloorCFQuadraticOrders.rectFrac": "FloorCFQuadraticOrders.RectElem → FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rectFrac_bounds": "∀ (z : FloorCFQuadraticOrders.RectElem),   And (Rat.instLE.le 0 (FloorCFQuadraticOrders.rectFrac z).s)     (And (Rat.instLT.lt (FloorCFQuadraticOrders.rectFrac z).s 1)       (And (Rat.instLE.le 0 (FloorCFQuadraticOrders.rectFrac z).t)         (Rat.instLT.lt (FloorCFQuadraticOrders.rectFrac z).t 1)))",
+      "FloorCFQuadraticOrders.rectHyperbolic_no_rational_fixed": "∀ {d : Nat},   instLENat.le 5 d →     ∀ (z : FloorCFQuadraticOrders.RectElem),       And (Ne (FloorCFQuadraticOrders.rectToComplex d z) (FloorCFQuadraticOrders.rectAttractPoint d))         (And (Ne (FloorCFQuadraticOrders.rectToComplex d z) (FloorCFQuadraticOrders.rectRepelPoint d))           (Ne (FloorCFQuadraticOrders.rectTailStep d z) z))",
+      "FloorCFQuadraticOrders.rectIntDiv": "Nat → Prod Int Int → Prod Int Int → FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rectIntDiv_init": "∀ (d : Nat) (z : FloorCFQuadraticOrders.RectElem),   Eq     (FloorCFQuadraticOrders.rectIntDiv d (FloorCFQuadraticOrders.rectInitPair z).fst       (FloorCFQuadraticOrders.rectInitPair z).snd)     z",
+      "FloorCFQuadraticOrders.rectIntDiv_norm_identity": "∀ (d : Nat) (A B : Prod Int Int),   Ne (FloorCFQuadraticOrders.rectIntNorm d B) 0 →     Eq       (instHMul.hMul (FloorCFQuadraticOrders.rectIntNorm d B).cast         (FloorCFQuadraticOrders.rectNorm d (FloorCFQuadraticOrders.rectIntDiv d A B)))       (FloorCFQuadraticOrders.rectIntNorm d A).cast",
+      "FloorCFQuadraticOrders.rectIntNorm": "Nat → Prod Int Int → Int",
+      "FloorCFQuadraticOrders.rectIntNorm_init_pos": "∀ (d : Nat) (z : FloorCFQuadraticOrders.RectElem),   Int.instLTInt.lt 0 (FloorCFQuadraticOrders.rectIntNorm d (FloorCFQuadraticOrders.rectInitPair z).snd)",
+      "FloorCFQuadraticOrders.rectInv": "Nat → FloorCFQuadraticOrders.RectElem → FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rectInv_inv": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z : FloorCFQuadraticOrders.RectElem},       Ne z { s := 0, t := 0 } → Eq (FloorCFQuadraticOrders.rectInv d (FloorCFQuadraticOrders.rectInv d z)) z",
+      "FloorCFQuadraticOrders.rectNorm": "Nat → FloorCFQuadraticOrders.RectElem → Rat",
+      "FloorCFQuadraticOrders.rectNorm_eq_zero_iff": "∀ {d : Nat},   instLENat.le 1 d →     ∀ (z : FloorCFQuadraticOrders.RectElem), Iff (Eq (FloorCFQuadraticOrders.rectNorm d z) 0) (Eq z { s := 0, t := 0 })",
+      "FloorCFQuadraticOrders.rectNorm_nonneg": "∀ (d : Nat) (z : FloorCFQuadraticOrders.RectElem), Rat.instLE.le 0 (FloorCFQuadraticOrders.rectNorm d z)",
+      "FloorCFQuadraticOrders.rectNorm_pos": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z : FloorCFQuadraticOrders.RectElem},       Ne z { s := 0, t := 0 } → Rat.instLT.lt 0 (FloorCFQuadraticOrders.rectNorm d z)",
+      "FloorCFQuadraticOrders.rectNorm_rectInv": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z : FloorCFQuadraticOrders.RectElem},       Ne z { s := 0, t := 0 } →         Eq (FloorCFQuadraticOrders.rectNorm d (FloorCFQuadraticOrders.rectInv d z))           (Rat.instInv.inv (FloorCFQuadraticOrders.rectNorm d z))",
+      "FloorCFQuadraticOrders.rectOrbit": "Nat → FloorCFQuadraticOrders.RectElem → Nat → Option FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rectOrbit_add": "∀ (d : Nat) (z : FloorCFQuadraticOrders.RectElem) (m n : Nat),   Eq (FloorCFQuadraticOrders.rectOrbit d z (instHAdd.hAdd m n))     (FloorCFQuadraticOrders.rectOrbit_add.match_1 (fun x => Option FloorCFQuadraticOrders.RectElem)       (FloorCFQuadraticOrders.rectOrbit d z m) (fun _ => Option.none) fun w => FloorCFQuadraticOrders.rectOrbit d w n)",
+      "FloorCFQuadraticOrders.rectOrbit_none_add": "∀ (d : Nat) (z : FloorCFQuadraticOrders.RectElem) {n : Nat},   Eq (FloorCFQuadraticOrders.rectOrbit d z n) Option.none →     ∀ (k : Nat), Eq (FloorCFQuadraticOrders.rectOrbit d z (instHAdd.hAdd n k)) Option.none",
+      "FloorCFQuadraticOrders.rectOrbit_tail_iterate": "∀ {d : Nat} {z₀ w₀ : FloorCFQuadraticOrders.RectElem} {N : Nat},   Eq (FloorCFQuadraticOrders.rectOrbit d z₀ N) (Option.some w₀) →     (∀ (n : Nat),         GE.ge n N →           Exists fun w =>             And (Eq (FloorCFQuadraticOrders.rectOrbit d z₀ n) (Option.some w))               (Eq (FloorCFQuadraticOrders.rectFloor w) { fst := 0, snd := -1 })) →       ∀ (k : Nat),         And           (Eq (FloorCFQuadraticOrders.rectOrbit d z₀ (instHAdd.hAdd N k))             (Option.some (Nat.iterate (FloorCFQuadraticOrders.rectTailStep d) k w₀)))           (And (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep d) k w₀) { s := 0, t := -1 })             (Eq (FloorCFQuadraticOrders.rectFloor (Nat.iterate (FloorCFQuadraticOrders.rectTailStep d) k w₀))               { fst := 0, snd := -1 }))",
+      "FloorCFQuadraticOrders.rectPairSeq": "Nat → FloorCFQuadraticOrders.RectElem → Nat → Prod (Prod Int Int) (Prod Int Int)",
+      "FloorCFQuadraticOrders.rectPairSeq_infinite_inv": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z₀ : FloorCFQuadraticOrders.RectElem},       FloorCFQuadraticOrders.RectInfinite d z₀ →         ∀ (n : Nat),           have p := FloorCFQuadraticOrders.rectPairSeq d z₀ n;           And (Int.instLTInt.lt 0 (FloorCFQuadraticOrders.rectIntNorm d p.snd))             (Eq (FloorCFQuadraticOrders.rectOrbit d z₀ n)               (Option.some (FloorCFQuadraticOrders.rectIntDiv d p.fst p.snd)))",
+      "FloorCFQuadraticOrders.rectPairStep": "Nat → Prod (Prod Int Int) (Prod Int Int) → Prod (Prod Int Int) (Prod Int Int)",
+      "FloorCFQuadraticOrders.rectPairStep_props": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {A B : Prod Int Int},       Int.instLTInt.lt 0 (FloorCFQuadraticOrders.rectIntNorm d B) →         Ne (FloorCFQuadraticOrders.rectFrac (FloorCFQuadraticOrders.rectIntDiv d A B)) { s := 0, t := 0 } →           have p' := FloorCFQuadraticOrders.rectPairStep d { fst := A, snd := B };           And (Int.instLTInt.lt 0 (FloorCFQuadraticOrders.rectIntNorm d p'.snd))             (And               (Eq (FloorCFQuadraticOrders.rectIntNorm d p'.snd).cast                 (instHMul.hMul (FloorCFQuadraticOrders.rectIntNorm d B).cast                   (FloorCFQuadraticOrders.rectNorm d                     (FloorCFQuadraticOrders.rectFrac (FloorCFQuadraticOrders.rectIntDiv d A B)))))               (Eq (FloorCFQuadraticOrders.rectIntDiv d p'.fst p'.snd)                 (FloorCFQuadraticOrders.rectInv d                   (FloorCFQuadraticOrders.rectFrac (FloorCFQuadraticOrders.rectIntDiv d A B)))))",
+      "FloorCFQuadraticOrders.rectRepelPoint": "Nat → Complex",
+      "FloorCFQuadraticOrders.rectStep": "Nat → FloorCFQuadraticOrders.RectElem → Option FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rectStep_eq_rectTailStep_of_floor": "∀ {d : Nat} {z : FloorCFQuadraticOrders.RectElem},   Eq (FloorCFQuadraticOrders.rectFloor z) { fst := 0, snd := -1 } →     Ne z { s := 0, t := -1 } →       Eq (FloorCFQuadraticOrders.rectStep d z) (Option.some (FloorCFQuadraticOrders.rectTailStep d z))",
+      "FloorCFQuadraticOrders.rectTailStep": "Nat → FloorCFQuadraticOrders.RectElem → FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rectTailStep_d1_period3": "∀ {z : FloorCFQuadraticOrders.RectElem},   Ne z { s := 0, t := -1 } →     Ne (FloorCFQuadraticOrders.rectTailStep 1 z) { s := 0, t := -1 } →       And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 1) 3 z) z)         (Ne (FloorCFQuadraticOrders.rectTailStep 1 z) z)",
+      "FloorCFQuadraticOrders.rectTailStep_d2_period4": "∀ {z : FloorCFQuadraticOrders.RectElem},   Ne z { s := 0, t := -1 } →     Ne (FloorCFQuadraticOrders.rectTailStep 2 z) { s := 0, t := -1 } →       Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 2 z) { s := 0, t := -1 } →         And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 4 z) z)           (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 2 z) z)",
+      "FloorCFQuadraticOrders.rectTailStep_d3_period6": "∀ {z : FloorCFQuadraticOrders.RectElem},   Ne z { s := 0, t := -1 } →     Ne (FloorCFQuadraticOrders.rectTailStep 3 z) { s := 0, t := -1 } →       Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 2 z) { s := 0, t := -1 } →         Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 3 z) { s := 0, t := -1 } →           Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 4 z) { s := 0, t := -1 } →             And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 6 z) z)               (And                 (Or (Eq z { s := 1 / 2, t := -1 / 2 }) (Eq z { s := -1 / 2, t := -1 / 2 }) →                   Eq (FloorCFQuadraticOrders.rectTailStep 3 z) z)                 (Ne z { s := 1 / 2, t := -1 / 2 } →                   Ne z { s := -1 / 2, t := -1 / 2 } →                     And (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 2 z) z)                       (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 3 z) z)))",
+      "FloorCFQuadraticOrders.rectTailStep_parabolicPoint": "∀ {u : FloorCFQuadraticOrders.RectElem},   Ne u { s := 0, t := 0 } →     Ne u { s := 0, t := 1 / 2 } →       Eq (FloorCFQuadraticOrders.rectTailStep 4 (FloorCFQuadraticOrders.parabolicPoint u))         (FloorCFQuadraticOrders.parabolicPoint { s := u.s, t := instHSub.hSub u.t (1 / 2) })",
+      "FloorCFQuadraticOrders.rectTerminates_iff_not_infinite": "∀ (d : Nat) (z : FloorCFQuadraticOrders.RectElem),   Iff (FloorCFQuadraticOrders.RectTerminates d z) (Not (FloorCFQuadraticOrders.RectInfinite d z))",
+      "FloorCFQuadraticOrders.rectTerminates_of_real": "∀ (d : Nat) (s : Rat), FloorCFQuadraticOrders.RectTerminates d { s := s, t := 0 }",
+      "FloorCFQuadraticOrders.rectTerminates_of_real_aux": "∀ (d q : Nat) (s : Rat), instLENat.le s.den q → FloorCFQuadraticOrders.RectTerminates d { s := s, t := 0 }",
+      "FloorCFQuadraticOrders.rectTerminates_of_real_nonvacuous": "Exists fun d => Exists fun s => True",
+      "FloorCFQuadraticOrders.rectToComplex": "Nat → FloorCFQuadraticOrders.RectElem → Complex",
+      "FloorCFQuadraticOrders.rectToComplex_d4": "∀ (z : FloorCFQuadraticOrders.RectElem),   Eq (FloorCFQuadraticOrders.rectToComplex 4 z)     (instHAdd.hAdd z.s.cast (instHMul.hMul (instHMul.hMul 2 z.t.cast) Complex.I))",
+      "FloorCFQuadraticOrders.rectToComplex_inj": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z w : FloorCFQuadraticOrders.RectElem},       Eq (FloorCFQuadraticOrders.rectToComplex d z) (FloorCFQuadraticOrders.rectToComplex d w) → Eq z w",
+      "FloorCFQuadraticOrders.rectToComplex_ne_zero": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z : FloorCFQuadraticOrders.RectElem}, Ne z { s := 0, t := 0 } → Ne (FloorCFQuadraticOrders.rectToComplex d z) 0",
+      "FloorCFQuadraticOrders.rectToComplex_parabolicPoint": "∀ {u : FloorCFQuadraticOrders.RectElem},   Ne u { s := 0, t := 0 } →     Eq (FloorCFQuadraticOrders.rectToComplex 4 (FloorCFQuadraticOrders.parabolicPoint u))       (instHAdd.hAdd (Complex.instNeg.neg Complex.I) (Complex.instInv.inv (FloorCFQuadraticOrders.rectToComplex 4 u)))",
+      "FloorCFQuadraticOrders.rectToComplex_rectInv": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z : FloorCFQuadraticOrders.RectElem},       Ne z { s := 0, t := 0 } →         Eq (FloorCFQuadraticOrders.rectToComplex d (FloorCFQuadraticOrders.rectInv d z))           (Complex.instInv.inv (FloorCFQuadraticOrders.rectToComplex d z))",
+      "FloorCFQuadraticOrders.rectToComplex_rectStep": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z z' : FloorCFQuadraticOrders.RectElem},       Eq (FloorCFQuadraticOrders.rectStep d z) (Option.some z') →         Eq (FloorCFQuadraticOrders.rectToComplex d z')           (Complex.instInv.inv             (instHSub.hSub (FloorCFQuadraticOrders.rectToComplex d z)               (instHAdd.hAdd (FloorCFQuadraticOrders.rectFloor z).fst.cast                 (instHMul.hMul (FloorCFQuadraticOrders.rectFloor z).snd.cast                   (instHMul.hMul (Complex.ofReal d.cast.sqrt) Complex.I)))))",
+      "FloorCFQuadraticOrders.rectToComplex_rectStep_nonvacuous": "Exists fun d => Exists fun x => Exists fun z => Exists fun z' => Exists fun x => True",
+      "FloorCFQuadraticOrders.rectToComplex_rectTailStep": "∀ {d : Nat},   instLENat.le 1 d →     ∀ {z : FloorCFQuadraticOrders.RectElem},       Ne z { s := 0, t := -1 } →         Eq (FloorCFQuadraticOrders.rectToComplex d (FloorCFQuadraticOrders.rectTailStep d z))           (Complex.instInv.inv             (instHAdd.hAdd (FloorCFQuadraticOrders.rectToComplex d z)               (instHMul.hMul (Complex.ofReal d.cast.sqrt) Complex.I)))",
+      "FloorCFQuadraticOrders.rect_elliptic_classification": "∀ (z : FloorCFQuadraticOrders.RectElem),   And     (Or (FloorCFQuadraticOrders.RectTerminates 1 z)       (Exists fun N =>         Exists fun w =>           And (Eq (FloorCFQuadraticOrders.rectOrbit 1 z N) (Option.some w))             (And               (∀ (k : Nat),                 And                   (Eq (FloorCFQuadraticOrders.rectOrbit 1 z (instHAdd.hAdd N k))                     (Option.some (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 1) k w)))                   (Eq (FloorCFQuadraticOrders.rectFloor (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 1) k w))                     { fst := 0, snd := -1 }))               (And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 1) 3 w) w)                 (Ne (FloorCFQuadraticOrders.rectTailStep 1 w) w)))))     (And       (Or (FloorCFQuadraticOrders.RectTerminates 2 z)         (Exists fun N =>           Exists fun w =>             And (Eq (FloorCFQuadraticOrders.rectOrbit 2 z N) (Option.some w))               (And                 (∀ (k : Nat),                   And                     (Eq (FloorCFQuadraticOrders.rectOrbit 2 z (instHAdd.hAdd N k))                       (Option.some (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) k w)))                     (Eq (FloorCFQuadraticOrders.rectFloor (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) k w))                       { fst := 0, snd := -1 }))                 (And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 4 w) w)                   (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 2 w) w)))))       (Or (FloorCFQuadraticOrders.RectTerminates 3 z)         (Exists fun N =>           Exists fun w =>             And (Eq (FloorCFQuadraticOrders.rectOrbit 3 z N) (Option.some w))               (And                 (∀ (k : Nat),                   And                     (Eq (FloorCFQuadraticOrders.rectOrbit 3 z (instHAdd.hAdd N k))                       (Option.some (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) k w)))                     (Eq (FloorCFQuadraticOrders.rectFloor (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) k w))                       { fst := 0, snd := -1 }))                 (Or (And (Eq w { s := 1 / 2, t := -1 / 2 }) (Eq (FloorCFQuadraticOrders.rectTailStep 3 w) w))                   (And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 6 w) w)                     (And (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 2 w) w)                       (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 3 w) w))))))))",
+      "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous": "Exists fun z => True",
+      "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles": "And   (And     (Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 1) (Option.some { s := 12 / 13, t := -8 / 13 }))     (And       (Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 2)         (Option.some { s := 12 / 13, t := -5 / 13 }))       (And         (Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 3)           (Option.some { s := 3 / 4, t := -1 / 2 }))         (And           (Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 2 / 3, t := -1 / 2 } 1)             (Option.some { s := 24 / 25, t := -18 / 25 }))           (And             (Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 2 / 3, t := -1 / 2 } 2)               (Option.some { s := 24 / 25, t := -7 / 25 }))             (Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 2 / 3, t := -1 / 2 } 3)               (Option.some { s := 2 / 3, t := -1 / 2 })))))))   (And     (∀ (s : Rat),       Rat.instLT.lt (1 / 2) s →         Rat.instLT.lt s (3 / 4) →           And (Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := s, t := -1 / 2 } 3) (Option.some { s := s, t := -1 / 2 }))             (And               (Ne (FloorCFQuadraticOrders.rectOrbit 1 { s := s, t := -1 / 2 } 1) (Option.some { s := s, t := -1 / 2 }))               (∀ (s' : Rat),                 Rat.instLT.lt (1 / 2) s' →                   Rat.instLT.lt s' (3 / 4) →                     Ne s' s →                       ∀ (k : Nat),                         instLTNat.lt k 3 →                           Ne (FloorCFQuadraticOrders.rectOrbit 1 { s := s, t := -1 / 2 } k)                             (Option.some { s := s', t := -1 / 2 }))))     (And       (∀ (s : Rat),         Rat.instLT.lt (3 / 4) s →           Rat.instLT.lt s 1 →             And               (Eq (FloorCFQuadraticOrders.rectOrbit 2 { s := s, t := -1 / 2 } 4) (Option.some { s := s, t := -1 / 2 }))               (And                 (Ne (FloorCFQuadraticOrders.rectOrbit 2 { s := s, t := -1 / 2 } 2)                   (Option.some { s := s, t := -1 / 2 }))                 (∀ (s' : Rat),                   Rat.instLT.lt (3 / 4) s' →                     Rat.instLT.lt s' 1 →                       Ne s' s →                         ∀ (k : Nat),                           instLTNat.lt k 4 →                             Ne (FloorCFQuadraticOrders.rectOrbit 2 { s := s, t := -1 / 2 } k)                               (Option.some { s := s', t := -1 / 2 }))))       (∀ (s : Rat),         Rat.instLT.lt (1 / 2) s →           Rat.instLT.lt s 1 →             And               (Eq (FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } 6) (Option.some { s := s, t := -1 / 2 }))               (And                 (Ne (FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } 2)                   (Option.some { s := s, t := -1 / 2 }))                 (And                   (Ne (FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } 3)                     (Option.some { s := s, t := -1 / 2 }))                   (∀ (s' : Rat),                     Rat.instLT.lt (1 / 2) s' →                       Rat.instLT.lt s' 1 →                         Ne s' s →                           ∀ (k : Nat),                             instLTNat.lt k 6 →                               Ne (FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } k)                                 (Option.some { s := s', t := -1 / 2 })))))))",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period": "∀ (z : FloorCFQuadraticOrders.RectElem),   And     (And (Ne z { s := 0, t := -1 }) (Ne (FloorCFQuadraticOrders.rectTailStep 1 z) { s := 0, t := -1 }) →       And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 1) 3 z) z)         (Ne (FloorCFQuadraticOrders.rectTailStep 1 z) z))     (And       (And (Ne z { s := 0, t := -1 })           (And (Ne (FloorCFQuadraticOrders.rectTailStep 2 z) { s := 0, t := -1 })             (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 2 z) { s := 0, t := -1 })) →         And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 4 z) z)           (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 2) 2 z) z))       (And (Ne z { s := 0, t := -1 })           (And (Ne (FloorCFQuadraticOrders.rectTailStep 3 z) { s := 0, t := -1 })             (And (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 2 z) { s := 0, t := -1 })               (And (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 3 z) { s := 0, t := -1 })                 (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 4 z) { s := 0, t := -1 })))) →         And (Eq (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 6 z) z)           (And             (Iff (Eq (FloorCFQuadraticOrders.rectTailStep 3 z) z)               (Or (Eq z { s := 1 / 2, t := -1 / 2 }) (Eq z { s := -1 / 2, t := -1 / 2 })))             (Ne z { s := 1 / 2, t := -1 / 2 } →               Ne z { s := -1 / 2, t := -1 / 2 } →                 And (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 2 z) z)                   (Ne (Nat.iterate (FloorCFQuadraticOrders.rectTailStep 3) 3 z) z)))))",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous": "Exists fun z => True",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit": "∀ (d : Nat),   instLENat.le 1 d →     ∀ (z₀ : FloorCFQuadraticOrders.RectElem),       Or (FloorCFQuadraticOrders.RectTerminates d z₀)         (Exists fun N =>           ∀ (n : Nat),             GE.ge n N →               Exists fun w =>                 And (Eq (FloorCFQuadraticOrders.rectOrbit d z₀ n) (Option.some w))                   (Eq (FloorCFQuadraticOrders.rectFloor w) { fst := 0, snd := -1 }))",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit_nonvacuous": "Exists fun d => Exists fun x => Exists fun z₀ => True",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence": "∀ (d : Nat),   instLENat.le 5 d →     ∀ (z : FloorCFQuadraticOrders.RectElem),       And (∀ (w : FloorCFQuadraticOrders.RectElem), Ne (FloorCFQuadraticOrders.rectTailStep d w) w)         (Or (FloorCFQuadraticOrders.RectTerminates d z)           (Exists fun N =>             And               (∀ (n : Nat),                 GE.ge n N →                   Exists fun w =>                     And (Eq (FloorCFQuadraticOrders.rectOrbit d z n) (Option.some w))                       (Eq (FloorCFQuadraticOrders.rectFloor w) { fst := 0, snd := -1 }))               (And                 (∀ (m n : Nat),                   instLENat.le N m →                     instLENat.le N n →                       Ne m n → Ne (FloorCFQuadraticOrders.rectOrbit d z m) (FloorCFQuadraticOrders.rectOrbit d z n))                 (Filter.Tendsto                   (fun n =>                     FloorCFQuadraticOrders.rectToComplex d                       ((FloorCFQuadraticOrders.rectOrbit d z n).getD { s := 0, t := 0 }))                   Filter.atTop (nhds (FloorCFQuadraticOrders.rectAttractPoint d))))))",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence_nonvacuous": "Exists fun d => Exists fun x => Exists fun z => True",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant": "∀ (d : Nat),   instLENat.le 5 d →     ∀ (z : FloorCFQuadraticOrders.RectElem),       Rat.instLE.le 0 z.s →         Rat.instLT.lt z.s 1 →           Rat.instLE.le (-1 / 2) z.t →             Rat.instLT.lt z.t 0 →               And (Eq (FloorCFQuadraticOrders.rectFloor z) { fst := 0, snd := -1 })                 (Exists fun z' =>                   And (Eq (FloorCFQuadraticOrders.rectStep d z) (Option.some z'))                     (And (Rat.instLE.le 0 z'.s)                       (And (Rat.instLT.lt z'.s 1) (And (Rat.instLE.le (-1 / 2) z'.t) (Rat.instLT.lt z'.t 0)))))",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant_nonvacuous": "Exists fun d => Exists fun x => Exists fun z => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy": "∀ (z : FloorCFQuadraticOrders.RectElem),   Or (FloorCFQuadraticOrders.RectTerminates 4 z)     (Or       (Exists fun N =>         ∀ (n : Nat), GE.ge n N → Eq (FloorCFQuadraticOrders.rectOrbit 4 z n) (Option.some { s := 0, t := -1 / 2 }))       (Exists fun K =>         Exists fun u =>           And (Rat.instLE.le 0 u.s)             (And (Rat.instLT.lt u.t (-1 / 2))               (And                 (∀ (n : Nat),                   Eq (FloorCFQuadraticOrders.rectOrbit 4 z (instHAdd.hAdd K n))                     (Option.some                       (FloorCFQuadraticOrders.parabolicPoint                         { s := u.s, t := instHSub.hSub u.t (instHDiv.hDiv n.cast 2) })))                 (And                   (∀ (m n : Nat),                     Ne m n →                       Ne (FloorCFQuadraticOrders.rectOrbit 4 z (instHAdd.hAdd K m))                         (FloorCFQuadraticOrders.rectOrbit 4 z (instHAdd.hAdd K n)))                   (Filter.Tendsto                     (fun n =>                       FloorCFQuadraticOrders.rectToComplex 4                         ((FloorCFQuadraticOrders.rectOrbit 4 z (instHAdd.hAdd K n)).getD { s := 0, t := 0 }))                     Filter.atTop (nhds (Complex.instNeg.neg Complex.I))))))))",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous": "Exists fun z => True",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant": "∀ (u : FloorCFQuadraticOrders.RectElem),   Rat.instLE.le 0 u.s →     Rat.instLT.lt u.t (-1 / 2) →       And (Eq (FloorCFQuadraticOrders.rectFloor (FloorCFQuadraticOrders.parabolicPoint u)) { fst := 0, snd := -1 })         (And           (Eq (FloorCFQuadraticOrders.rectStep 4 (FloorCFQuadraticOrders.parabolicPoint u))             (Option.some (FloorCFQuadraticOrders.parabolicPoint { s := u.s, t := instHSub.hSub u.t (1 / 2) })))           (And (Rat.instLE.le 0 { s := u.s, t := instHSub.hSub u.t (1 / 2) }.s)             (Rat.instLT.lt { s := u.s, t := instHSub.hSub u.t (1 / 2) }.t (-1 / 2))))",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant_nonvacuous": "Exists fun u => Exists fun x => Exists fun x => True",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness": "∀ (n : Nat),   And     (Eq (FloorCFQuadraticOrders.rectOrbit 4 { s := 0, t := -1 / 4 } n)       (Option.some         { s := 0,           t := Rat.instNeg.neg (instHDiv.hDiv (instHAdd.hAdd n.cast 1) (instHMul.hMul 2 (instHAdd.hAdd n.cast 2))) }))     (instLENat.le       (Rat.instNeg.neg (instHDiv.hDiv (instHAdd.hAdd n.cast 1) (instHMul.hMul 2 (instHAdd.hAdd n.cast 2)))).den       (instHMul.hMul 2 (instHAdd.hAdd n 2)))",
+      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_neg": "Not (FloorCFQuadraticOrders.ObliqueInfinite 2 { s := 1, t := -2 })",
+      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_pos": "FloorCFQuadraticOrders.ObliqueInfinite 3 { s := -1 / 10, t := -3 / 5 }",
+      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_neg": "Not (FloorCFQuadraticOrders.ObliqueTerminates 3 { s := -1 / 10, t := -3 / 5 })",
+      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_pos": "FloorCFQuadraticOrders.ObliqueTerminates 2 { s := 1, t := -2 }",
+      "FloorCFQuadraticOrders.sanity_RectInfinite_neg": "Not (FloorCFQuadraticOrders.RectInfinite 1 { s := 2, t := -3 })",
+      "FloorCFQuadraticOrders.sanity_RectInfinite_pos": "FloorCFQuadraticOrders.RectInfinite 1 { s := 3 / 4, t := -1 / 2 }",
+      "FloorCFQuadraticOrders.sanity_RectTerminates_neg": "Not (FloorCFQuadraticOrders.RectTerminates 1 { s := 3 / 4, t := -1 / 2 })",
+      "FloorCFQuadraticOrders.sanity_RectTerminates_pos": "FloorCFQuadraticOrders.RectTerminates 1 { s := 2, t := -3 }",
+      "FloorCFQuadraticOrders.sanity_obliqueFloor_neg": "Ne (FloorCFQuadraticOrders.obliqueFloor { s := -1 / 10, t := -3 / 5 }) { fst := 0, snd := -1 }",
+      "FloorCFQuadraticOrders.sanity_obliqueFloor_pos": "Eq (FloorCFQuadraticOrders.obliqueFloor { s := -1 / 10, t := -3 / 5 }) { fst := -1, snd := -1 }",
+      "FloorCFQuadraticOrders.sanity_obliqueFrac_neg": "Ne (FloorCFQuadraticOrders.obliqueFrac { s := -1 / 10, t := -3 / 5 }) { s := 0, t := 0 }",
+      "FloorCFQuadraticOrders.sanity_obliqueFrac_pos": "Eq (FloorCFQuadraticOrders.obliqueFrac { s := -1 / 10, t := -3 / 5 }) { s := 9 / 10, t := 2 / 5 }",
+      "FloorCFQuadraticOrders.sanity_obliqueInv_neg": "Ne (FloorCFQuadraticOrders.obliqueInv 3 { s := 9 / 10, t := 2 / 5 }) { s := 0, t := 0 }",
+      "FloorCFQuadraticOrders.sanity_obliqueInv_pos": "Eq (FloorCFQuadraticOrders.obliqueInv 3 { s := 9 / 10, t := 2 / 5 }) { s := 50 / 93, t := -40 / 93 }",
+      "FloorCFQuadraticOrders.sanity_obliqueNorm_neg": "Ne (FloorCFQuadraticOrders.obliqueNorm 2 { s := 1, t := 1 }) 1",
+      "FloorCFQuadraticOrders.sanity_obliqueNorm_pos": "Eq (FloorCFQuadraticOrders.obliqueNorm 2 { s := 1, t := 1 }) 2",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_neg": "Eq (FloorCFQuadraticOrders.obliqueOrbit 2 { s := 1, t := -2 } 1) Option.none",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_pos": "Eq (FloorCFQuadraticOrders.obliqueOrbit 3 { s := -1 / 10, t := -3 / 5 } 1) (Option.some { s := 50 / 93, t := -40 / 93 })",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_neg": "Eq (FloorCFQuadraticOrders.obliqueStep 2 { s := 1, t := -2 }) Option.none",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_pos": "Eq (FloorCFQuadraticOrders.obliqueStep 3 { s := -1 / 10, t := -3 / 5 }) (Option.some { s := 50 / 93, t := -40 / 93 })",
+      "FloorCFQuadraticOrders.sanity_obliqueToComplex_neg": "Ne (FloorCFQuadraticOrders.obliqueToComplex 2 { s := 1, t := 0 }) 0",
+      "FloorCFQuadraticOrders.sanity_obliqueToComplex_pos": "Eq (FloorCFQuadraticOrders.obliqueToComplex 2 { s := 1, t := 0 }) 1",
+      "FloorCFQuadraticOrders.sanity_parabolicPoint_neg": "Ne (FloorCFQuadraticOrders.parabolicPoint { s := 0, t := -1 }) { s := 0, t := -1 / 2 }",
+      "FloorCFQuadraticOrders.sanity_parabolicPoint_pos": "Eq (FloorCFQuadraticOrders.parabolicPoint { s := 0, t := -1 }) { s := 0, t := -1 / 4 }",
+      "FloorCFQuadraticOrders.sanity_rectAttractPoint_neg": "Ne (FloorCFQuadraticOrders.rectAttractPoint 5) 0",
+      "FloorCFQuadraticOrders.sanity_rectAttractPoint_pos": "Eq (FloorCFQuadraticOrders.rectAttractPoint 5).re 0",
+      "FloorCFQuadraticOrders.sanity_rectFloor_neg": "Ne (FloorCFQuadraticOrders.rectFloor { s := 3 / 4, t := -1 / 2 }) { fst := 0, snd := 0 }",
+      "FloorCFQuadraticOrders.sanity_rectFloor_pos": "Eq (FloorCFQuadraticOrders.rectFloor { s := 3 / 4, t := -1 / 2 }) { fst := 0, snd := -1 }",
+      "FloorCFQuadraticOrders.sanity_rectFrac_neg": "Ne (FloorCFQuadraticOrders.rectFrac { s := 3 / 4, t := -1 / 2 }) { s := 0, t := 0 }",
+      "FloorCFQuadraticOrders.sanity_rectFrac_pos": "Eq (FloorCFQuadraticOrders.rectFrac { s := 3 / 4, t := -1 / 2 }) { s := 3 / 4, t := 1 / 2 }",
+      "FloorCFQuadraticOrders.sanity_rectInv_neg": "Ne (FloorCFQuadraticOrders.rectInv 1 { s := 3 / 4, t := 1 / 2 }) { s := 3 / 4, t := -1 / 2 }",
+      "FloorCFQuadraticOrders.sanity_rectInv_pos": "Eq (FloorCFQuadraticOrders.rectInv 1 { s := 3 / 4, t := 1 / 2 }) { s := 12 / 13, t := -8 / 13 }",
+      "FloorCFQuadraticOrders.sanity_rectNorm_neg": "Ne (FloorCFQuadraticOrders.rectNorm 1 { s := 3 / 4, t := 1 / 2 }) 1",
+      "FloorCFQuadraticOrders.sanity_rectNorm_pos": "Eq (FloorCFQuadraticOrders.rectNorm 1 { s := 3 / 4, t := 1 / 2 }) (13 / 16)",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_neg": "Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 2, t := -3 } 1) Option.none",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_pos": "Eq (FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 1) (Option.some { s := 12 / 13, t := -8 / 13 })",
+      "FloorCFQuadraticOrders.sanity_rectRepelPoint_neg": "Ne (FloorCFQuadraticOrders.rectRepelPoint 5) (FloorCFQuadraticOrders.rectAttractPoint 5)",
+      "FloorCFQuadraticOrders.sanity_rectRepelPoint_pos": "Eq (FloorCFQuadraticOrders.rectRepelPoint 5).re 0",
+      "FloorCFQuadraticOrders.sanity_rectStep_neg": "Eq (FloorCFQuadraticOrders.rectStep 1 { s := 2, t := -3 }) Option.none",
+      "FloorCFQuadraticOrders.sanity_rectStep_pos": "Eq (FloorCFQuadraticOrders.rectStep 1 { s := 3 / 4, t := -1 / 2 }) (Option.some { s := 12 / 13, t := -8 / 13 })",
+      "FloorCFQuadraticOrders.sanity_rectTailStep_neg": "Ne (FloorCFQuadraticOrders.rectTailStep 1 { s := 3 / 4, t := -1 / 2 }) { s := 3 / 4, t := -1 / 2 }",
+      "FloorCFQuadraticOrders.sanity_rectTailStep_pos": "Eq (FloorCFQuadraticOrders.rectTailStep 3 { s := 1 / 2, t := -1 / 2 }) { s := 1 / 2, t := -1 / 2 }",
+      "FloorCFQuadraticOrders.sanity_rectToComplex_neg": "Ne (FloorCFQuadraticOrders.rectToComplex 1 { s := 3, t := 4 }) 0",
+      "FloorCFQuadraticOrders.sanity_rectToComplex_pos": "Eq (FloorCFQuadraticOrders.rectToComplex 1 { s := 3, t := 4 }) (instHAdd.hAdd 3 (instHMul.hMul 4 Complex.I))",
+      "FloorCFQuadraticOrders.sanity_rectStep_ne_none": "Ne (FloorCFQuadraticOrders.rectStep 1 { s := 3 / 4, t := -1 / 2 }) Option.none",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_ne_none": "Ne (FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 1) Option.none",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_ne_none": "Ne (FloorCFQuadraticOrders.obliqueStep 3 { s := -1 / 10, t := -3 / 5 }) Option.none",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_ne_none": "Ne (FloorCFQuadraticOrders.obliqueOrbit 3 { s := -1 / 10, t := -3 / 5 } 1) Option.none",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_pos": "Eq   ((FloorCFQuadraticOrders.instDecidableEqRectElem.decEq { s := 1, t := 0 } { s := 1, t := 0 }).decide     (Eq { s := 1, t := 0 } { s := 1, t := 0 }))   Bool.true",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_neg": "Ne   ((FloorCFQuadraticOrders.instDecidableEqRectElem.decEq { s := 1, t := 0 } { s := 0, t := 1 }).decide     (Eq { s := 1, t := 0 } { s := 0, t := 1 }))   Bool.true",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_pos": "Eq   ((FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq { s := 1, t := 0 } { s := 1, t := 0 }).decide     (Eq { s := 1, t := 0 } { s := 1, t := 0 }))   Bool.true",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_neg": "Ne   ((FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq { s := 1, t := 0 } { s := 0, t := 1 }).decide     (Eq { s := 1, t := 0 } { s := 0, t := 1 }))   Bool.true"
+    },
+    "verify_axiom_queries_count": 172,
+    "trusted_definition_surface": [
+      "FloorCFQuadraticOrders.ObliqueElem.casesOn (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.ObliqueElem.mk (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.ObliqueElem.rec (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.ObliqueElem.s (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.ObliqueElem.t (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.RectElem.casesOn (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.RectElem.mk (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.RectElem.rec (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.RectElem.s (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.RectElem.t (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq._proof_1 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq._proof_3 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq._proof_4 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq.match_1 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq._proof_1 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq._proof_3 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq._proof_4 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq.match_1 (FloorCFQuadraticOrders.Defs)",
+      "FloorCFQuadraticOrders.obliqueOrbit_add.match_1 (FloorCFQuadraticOrders.ObliqueDescent)",
+      "FloorCFQuadraticOrders.rectOrbit_add.match_1 (FloorCFQuadraticOrders.RectDescent)"
+    ],
+    "custom_definition_count": 22,
+    "spec_comparator_checked": 57,
+    "spec_comparator_theorems_checked": 15,
+    "spec_comparator_definitions_checked": 42,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "FloorCFQuadraticOrders.rectToComplex_rectStep": "∀ {d : ℕ}, 1 ≤ d → ∀ {z z' : FloorCFQuadraticOrders.RectElem}, FloorCFQuadraticOrders.rectStep d z = some z' → FloorCFQuadraticOrders.rectToComplex d z' = (FloorCFQuadraticOrders.rectToComplex d z - (↑(FloorCFQuadraticOrders.rectFloor z).1 + ↑(FloorCFQuadraticOrders.rectFloor z).2 * (↑√↑d * Complex.I)))⁻¹",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep": "∀ {c : ℕ}, 1 ≤ c → ∀ {z z' : FloorCFQuadraticOrders.ObliqueElem}, FloorCFQuadraticOrders.obliqueStep c z = some z' → FloorCFQuadraticOrders.obliqueToComplex c z' = (FloorCFQuadraticOrders.obliqueToComplex c z - (↑(FloorCFQuadraticOrders.obliqueFloor z).1 + ↑(FloorCFQuadraticOrders.obliqueFloor z).2 * ((-1 + ↑√(4 * ↑c - 1) * Complex.I) / 2)))⁻¹",
+      "FloorCFQuadraticOrders.rectTerminates_of_real": "∀ (d : ℕ) (s : ℚ), FloorCFQuadraticOrders.RectTerminates d { s := s, t := 0 }",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit": "∀ (d : ℕ), 1 ≤ d → ∀ (z₀ : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.RectTerminates d z₀ ∨ ∃ (N : ℕ), ∀ n ≥ N, ∃ (w : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.rectOrbit d z₀ n = some w ∧ FloorCFQuadraticOrders.rectFloor w = (0, -1)",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period": "∀ (z : FloorCFQuadraticOrders.RectElem), (z ≠ { s := 0, t := -1 } ∧ FloorCFQuadraticOrders.rectTailStep 1 z ≠ { s := 0, t := -1 } → (FloorCFQuadraticOrders.rectTailStep 1)^[3] z = z ∧ FloorCFQuadraticOrders.rectTailStep 1 z ≠ z) ∧ (z ≠ { s := 0, t := -1 } ∧ FloorCFQuadraticOrders.rectTailStep 2 z ≠ { s := 0, t := -1 } ∧ (FloorCFQuadraticOrders.rectTailStep 2)^[2] z ≠ { s := 0, t := -1 } → (FloorCFQuadraticOrders.rectTailStep 2)^[4] z = z ∧ (FloorCFQuadraticOrders.rectTailStep 2)^[2] z ≠ z) ∧ (z ≠ { s := 0, t := -1 } ∧ FloorCFQuadraticOrders.rectTailStep 3 z ≠ { s := 0, t := -1 } ∧ (FloorCFQuadraticOrders.rectTailStep 3)^[2] z ≠ { s := 0, t := -1 } ∧ (FloorCFQuadraticOrders.rectTailStep 3)^[3] z ≠ { s := 0, t := -1 } ∧ (FloorCFQuadraticOrders.rectTailStep 3)^[4] z ≠ { s := 0, t := -1 } → (FloorCFQuadraticOrders.rectTailStep 3)^[6] z = z ∧ (FloorCFQuadraticOrders.rectTailStep 3 z = z ↔ z = { s := 1 / 2, t := -1 / 2 } ∨ z = { s := -1 / 2, t := -1 / 2 }) ∧ (z ≠ { s := 1 / 2, t := -1 / 2 } → z ≠ { s := -1 / 2, t := -1 / 2 } → (FloorCFQuadraticOrders.rectTailStep 3)^[2] z ≠ z ∧ (FloorCFQuadraticOrders.rectTailStep 3)^[3] z ≠ z))",
+      "FloorCFQuadraticOrders.rect_elliptic_classification": "∀ (z : FloorCFQuadraticOrders.RectElem), (FloorCFQuadraticOrders.RectTerminates 1 z ∨ ∃ (N : ℕ) (w : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.rectOrbit 1 z N = some w ∧ (∀ (k : ℕ), FloorCFQuadraticOrders.rectOrbit 1 z (N + k) = some ((FloorCFQuadraticOrders.rectTailStep 1)^[k] w) ∧ FloorCFQuadraticOrders.rectFloor ((FloorCFQuadraticOrders.rectTailStep 1)^[k] w) = (0, -1)) ∧ (FloorCFQuadraticOrders.rectTailStep 1)^[3] w = w ∧ FloorCFQuadraticOrders.rectTailStep 1 w ≠ w) ∧ (FloorCFQuadraticOrders.RectTerminates 2 z ∨ ∃ (N : ℕ) (w : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.rectOrbit 2 z N = some w ∧ (∀ (k : ℕ), FloorCFQuadraticOrders.rectOrbit 2 z (N + k) = some ((FloorCFQuadraticOrders.rectTailStep 2)^[k] w) ∧ FloorCFQuadraticOrders.rectFloor ((FloorCFQuadraticOrders.rectTailStep 2)^[k] w) = (0, -1)) ∧ (FloorCFQuadraticOrders.rectTailStep 2)^[4] w = w ∧ (FloorCFQuadraticOrders.rectTailStep 2)^[2] w ≠ w) ∧ (FloorCFQuadraticOrders.RectTerminates 3 z ∨ ∃ (N : ℕ) (w : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.rectOrbit 3 z N = some w ∧ (∀ (k : ℕ), FloorCFQuadraticOrders.rectOrbit 3 z (N + k) = some ((FloorCFQuadraticOrders.rectTailStep 3)^[k] w) ∧ FloorCFQuadraticOrders.rectFloor ((FloorCFQuadraticOrders.rectTailStep 3)^[k] w) = (0, -1)) ∧ (w = { s := 1 / 2, t := -1 / 2 } ∧ FloorCFQuadraticOrders.rectTailStep 3 w = w ∨ (FloorCFQuadraticOrders.rectTailStep 3)^[6] w = w ∧ (FloorCFQuadraticOrders.rectTailStep 3)^[2] w ≠ w ∧ (FloorCFQuadraticOrders.rectTailStep 3)^[3] w ≠ w))",
+      "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles": "(FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 1 = some { s := 12 / 13, t := -8 / 13 } ∧ FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 2 = some { s := 12 / 13, t := -5 / 13 } ∧ FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 3 = some { s := 3 / 4, t := -1 / 2 } ∧ FloorCFQuadraticOrders.rectOrbit 1 { s := 2 / 3, t := -1 / 2 } 1 = some { s := 24 / 25, t := -18 / 25 } ∧ FloorCFQuadraticOrders.rectOrbit 1 { s := 2 / 3, t := -1 / 2 } 2 = some { s := 24 / 25, t := -7 / 25 } ∧ FloorCFQuadraticOrders.rectOrbit 1 { s := 2 / 3, t := -1 / 2 } 3 = some { s := 2 / 3, t := -1 / 2 }) ∧ (∀ (s : ℚ), 1 / 2 < s → s < 3 / 4 → FloorCFQuadraticOrders.rectOrbit 1 { s := s, t := -1 / 2 } 3 = some { s := s, t := -1 / 2 } ∧ FloorCFQuadraticOrders.rectOrbit 1 { s := s, t := -1 / 2 } 1 ≠ some { s := s, t := -1 / 2 } ∧ ∀ (s' : ℚ), 1 / 2 < s' → s' < 3 / 4 → s' ≠ s → ∀ k < 3, FloorCFQuadraticOrders.rectOrbit 1 { s := s, t := -1 / 2 } k ≠ some { s := s', t := -1 / 2 }) ∧ (∀ (s : ℚ), 3 / 4 < s → s < 1 → FloorCFQuadraticOrders.rectOrbit 2 { s := s, t := -1 / 2 } 4 = some { s := s, t := -1 / 2 } ∧ FloorCFQuadraticOrders.rectOrbit 2 { s := s, t := -1 / 2 } 2 ≠ some { s := s, t := -1 / 2 } ∧ ∀ (s' : ℚ), 3 / 4 < s' → s' < 1 → s' ≠ s → ∀ k < 4, FloorCFQuadraticOrders.rectOrbit 2 { s := s, t := -1 / 2 } k ≠ some { s := s', t := -1 / 2 }) ∧ ∀ (s : ℚ), 1 / 2 < s → s < 1 → FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } 6 = some { s := s, t := -1 / 2 } ∧ FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } 2 ≠ some { s := s, t := -1 / 2 } ∧ FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } 3 ≠ some { s := s, t := -1 / 2 } ∧ ∀ (s' : ℚ), 1 / 2 < s' → s' < 1 → s' ≠ s → ∀ k < 6, FloorCFQuadraticOrders.rectOrbit 3 { s := s, t := -1 / 2 } k ≠ some { s := s', t := -1 / 2 }",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant": "∀ (u : FloorCFQuadraticOrders.RectElem), 0 ≤ u.s → u.t < -1 / 2 → FloorCFQuadraticOrders.rectFloor (FloorCFQuadraticOrders.parabolicPoint u) = (0, -1) ∧ FloorCFQuadraticOrders.rectStep 4 (FloorCFQuadraticOrders.parabolicPoint u) = some (FloorCFQuadraticOrders.parabolicPoint { s := u.s, t := u.t - 1 / 2 }) ∧ 0 ≤ { s := u.s, t := u.t - 1 / 2 }.s ∧ { s := u.s, t := u.t - 1 / 2 }.t < -1 / 2",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy": "∀ (z : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.RectTerminates 4 z ∨ (∃ (N : ℕ), ∀ n ≥ N, FloorCFQuadraticOrders.rectOrbit 4 z n = some { s := 0, t := -1 / 2 }) ∨ ∃ (K : ℕ) (u : FloorCFQuadraticOrders.RectElem), 0 ≤ u.s ∧ u.t < -1 / 2 ∧ (∀ (n : ℕ), FloorCFQuadraticOrders.rectOrbit 4 z (K + n) = some (FloorCFQuadraticOrders.parabolicPoint { s := u.s, t := u.t - ↑n / 2 })) ∧ (∀ (m n : ℕ), m ≠ n → FloorCFQuadraticOrders.rectOrbit 4 z (K + m) ≠ FloorCFQuadraticOrders.rectOrbit 4 z (K + n)) ∧ Filter.Tendsto (fun (n : ℕ) => FloorCFQuadraticOrders.rectToComplex 4 ((FloorCFQuadraticOrders.rectOrbit 4 z (K + n)).getD { s := 0, t := 0 })) Filter.atTop (nhds (-Complex.I))",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness": "∀ (n : ℕ), FloorCFQuadraticOrders.rectOrbit 4 { s := 0, t := -1 / 4 } n = some { s := 0, t := -((↑n + 1) / (2 * (↑n + 2))) } ∧ (-((↑n + 1) / (2 * (↑n + 2)))).den ≤ 2 * (n + 2)",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant": "∀ (d : ℕ), 5 ≤ d → ∀ (z : FloorCFQuadraticOrders.RectElem), 0 ≤ z.s → z.s < 1 → -1 / 2 ≤ z.t → z.t < 0 → FloorCFQuadraticOrders.rectFloor z = (0, -1) ∧ ∃ (z' : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.rectStep d z = some z' ∧ 0 ≤ z'.s ∧ z'.s < 1 ∧ -1 / 2 ≤ z'.t ∧ z'.t < 0",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence": "∀ (d : ℕ), 5 ≤ d → ∀ (z : FloorCFQuadraticOrders.RectElem), (∀ (w : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.rectTailStep d w ≠ w) ∧ (FloorCFQuadraticOrders.RectTerminates d z ∨ ∃ (N : ℕ), (∀ n ≥ N, ∃ (w : FloorCFQuadraticOrders.RectElem), FloorCFQuadraticOrders.rectOrbit d z n = some w ∧ FloorCFQuadraticOrders.rectFloor w = (0, -1)) ∧ (∀ (m n : ℕ), N ≤ m → N ≤ n → m ≠ n → FloorCFQuadraticOrders.rectOrbit d z m ≠ FloorCFQuadraticOrders.rectOrbit d z n) ∧ Filter.Tendsto (fun (n : ℕ) => FloorCFQuadraticOrders.rectToComplex d ((FloorCFQuadraticOrders.rectOrbit d z n).getD { s := 0, t := 0 })) Filter.atTop (nhds (FloorCFQuadraticOrders.rectAttractPoint d)))",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination": "∀ (z₀ : FloorCFQuadraticOrders.ObliqueElem), FloorCFQuadraticOrders.ObliqueTerminates 2 z₀",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination": "∀ (z₀ : FloorCFQuadraticOrders.ObliqueElem), FloorCFQuadraticOrders.ObliqueTerminates 1 z₀",
+      "FloorCFQuadraticOrders.oblique_d11_six_cycle": "have z0 := { s := -1 / 10, t := -3 / 5 };\nFloorCFQuadraticOrders.obliqueOrbit 3 z0 1 = some { s := 50 / 93, t := -40 / 93 } ∧ FloorCFQuadraticOrders.obliqueOrbit 3 z0 2 = some { s := -3 / 89, t := -53 / 89 } ∧ FloorCFQuadraticOrders.obliqueOrbit 3 z0 3 = some { s := 25 / 46, t := -9 / 23 } ∧ FloorCFQuadraticOrders.obliqueOrbit 3 z0 4 = some { s := -2 / 33, t := -56 / 99 } ∧ FloorCFQuadraticOrders.obliqueOrbit 3 z0 5 = some { s := 50 / 103, t := -43 / 103 } ∧ FloorCFQuadraticOrders.obliqueOrbit 3 z0 6 = some z0 ∧ (∀ (k : ℕ), FloorCFQuadraticOrders.obliqueOrbit 3 z0 (6 * k) = some z0) ∧ ¬FloorCFQuadraticOrders.ObliqueTerminates 3 z0"
+    },
+    "statement_sha256": {
+      "FloorCFQuadraticOrders.rectToComplex_rectStep": "3551a4f854b81395d9076eef9f6f44bb00f600f1604bd4eebc47c707f22c72d6",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep": "3d6c5794abf190434e085b291f6be814d8447d5cd30d311e4f153b1f94b441ad",
+      "FloorCFQuadraticOrders.rectTerminates_of_real": "c6f36f47776eeee61d1c0a1866b6ab6896920771f3371810b47ff168f57e6379",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit": "6bef03cb1d942c47a92c7426dca79ebb1a31c6d141632157be9c084b93f5e264",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period": "0b3d9494100f4365f97b403208242155e91af2730cf5af9a5640a81452facaef",
+      "FloorCFQuadraticOrders.rect_elliptic_classification": "158cbbf50f1f6def5245097fed9da75715613e97c9d359efa756d8404a071ce3",
+      "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles": "0587c4a9f7b56ddbe2a9f3d0e0ceeab9794f8d8a1d79133242018c8c57cd80fd",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant": "37649b03003a9ba19de0aa95e023ac226f70f4efbda9a358b3367ce72b5c0ea3",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy": "4ae763d353f5b4dc744e84710810b864ca9853192aaa0a5b9bc7190a66c58309",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness": "c9a22af45bbe029eee331a6e6746dc0484ef8f3081c0df6642a8b35ab6d9c3cf",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant": "73b73579f30b44d9ab8633be08d0c85c06f1390b44b6181c467ea345848a4bcf",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence": "c7f41ef91551f0eb56e66dd63168d7c3a57cfc17c4bbc01b3cb12407c9423558",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination": "3bb78725684d5ad818131df76fe751aa191501480e973a18f2d59da3ed496f4b",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination": "b07af4f6618862b9bf48ed6cfd894494adbf1160a5c48cca2a02e20729b3dd88",
+      "FloorCFQuadraticOrders.oblique_d11_six_cycle": "116d1e199b0580c9a89a89c0c1fc3d3dc201d2b36daed3b8dec454f4bbaef36a"
+    },
+    "binders": {
+      "FloorCFQuadraticOrders.rectToComplex_rectStep": 5,
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep": 5,
+      "FloorCFQuadraticOrders.rectTerminates_of_real": 2,
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit": 3,
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period": 1,
+      "FloorCFQuadraticOrders.rect_elliptic_classification": 1,
+      "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles": 0,
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant": 3,
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy": 1,
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness": 1,
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant": 7,
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence": 3,
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination": 1,
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination": 1,
+      "FloorCFQuadraticOrders.oblique_d11_six_cycle": 0
+    },
+    "witness_coverage": {
+      "FloorCFQuadraticOrders.rectToComplex_rectStep": "required",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep": "required",
+      "FloorCFQuadraticOrders.rectTerminates_of_real": "inapplicable",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit": "required",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period": "required",
+      "FloorCFQuadraticOrders.rect_elliptic_classification": "required",
+      "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles": "inapplicable",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant": "required",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy": "required",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness": "inapplicable",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant": "required",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence": "required",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination": "required",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination": "required",
+      "FloorCFQuadraticOrders.oblique_d11_six_cycle": "inapplicable"
+    },
+    "nonvacuity": {
+      "FloorCFQuadraticOrders.rectToComplex_rectStep": "∃ (d : ℕ) (_ : 1 ≤ d) (z : FloorCFQuadraticOrders.RectElem) (z' : FloorCFQuadraticOrders.RectElem) (_ : FloorCFQuadraticOrders.rectStep d z = some z'), True",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep": "∃ (c : ℕ) (_ : 1 ≤ c) (z : FloorCFQuadraticOrders.ObliqueElem) (z' : FloorCFQuadraticOrders.ObliqueElem) (_ : FloorCFQuadraticOrders.obliqueStep c z = some z'), True",
+      "FloorCFQuadraticOrders.rectTerminates_of_real": "∃ (d : ℕ) (s : ℚ), True",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit": "∃ (d : ℕ) (_ : 1 ≤ d) (z₀ : FloorCFQuadraticOrders.RectElem), True",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period": "∃ (z : FloorCFQuadraticOrders.RectElem), True",
+      "FloorCFQuadraticOrders.rect_elliptic_classification": "∃ (z : FloorCFQuadraticOrders.RectElem), True",
+      "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles": "True",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant": "∃ (u : FloorCFQuadraticOrders.RectElem) (_ : 0 ≤ u.s) (_ : u.t < -1 / 2), True",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy": "∃ (z : FloorCFQuadraticOrders.RectElem), True",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness": "∃ (n : ℕ), True",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant": "∃ (d : ℕ) (_ : 5 ≤ d) (z : FloorCFQuadraticOrders.RectElem) (_ : 0 ≤ z.s) (_ : z.s < 1) (_ : -1 / 2 ≤ z.t) (_ : z.t < 0), True",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence": "∃ (d : ℕ) (_ : 5 ≤ d) (z : FloorCFQuadraticOrders.RectElem), True",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination": "∃ (z₀ : FloorCFQuadraticOrders.ObliqueElem), True",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination": "∃ (z₀ : FloorCFQuadraticOrders.ObliqueElem), True",
+      "FloorCFQuadraticOrders.oblique_d11_six_cycle": "True"
+    },
+    "witnesses": {
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep": [
+        "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.oblique_d11_six_cycle": [],
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination": [
+        "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous",
+        "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination": [
+        "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous",
+        "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rectTerminates_of_real": [],
+      "FloorCFQuadraticOrders.rectToComplex_rectStep": [
+        "FloorCFQuadraticOrders.rectToComplex_rectStep_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_elliptic_classification": [
+        "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
+        "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
+        "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles": [],
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period": [
+        "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
+        "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
+        "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit": [
+        "FloorCFQuadraticOrders.rect_eventually_constant_digit_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence": [
+        "FloorCFQuadraticOrders.rect_hyperbolic_convergence_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant": [
+        "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy": [
+        "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
+        "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
+        "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant": [
+        "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant_nonvacuous"
+      ],
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness": []
+    },
+    "surface": [
+      "FloorCFQuadraticOrders.rectFloor",
+      "FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.RectElem.mk",
+      "FloorCFQuadraticOrders.rectToComplex",
+      "FloorCFQuadraticOrders.rectStep",
+      "FloorCFQuadraticOrders.rectInv",
+      "FloorCFQuadraticOrders.rectNorm",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq",
+      "FloorCFQuadraticOrders.RectElem.rec",
+      "FloorCFQuadraticOrders.rectFrac",
+      "FloorCFQuadraticOrders.obliqueFloor",
+      "FloorCFQuadraticOrders.ObliqueElem",
+      "FloorCFQuadraticOrders.ObliqueElem.mk",
+      "FloorCFQuadraticOrders.obliqueToComplex",
+      "FloorCFQuadraticOrders.obliqueStep",
+      "FloorCFQuadraticOrders.obliqueInv",
+      "FloorCFQuadraticOrders.obliqueNorm",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq",
+      "FloorCFQuadraticOrders.ObliqueElem.rec",
+      "FloorCFQuadraticOrders.obliqueFrac",
+      "FloorCFQuadraticOrders.RectTerminates",
+      "FloorCFQuadraticOrders.rectOrbit",
+      "FloorCFQuadraticOrders.rectTailStep",
+      "FloorCFQuadraticOrders.parabolicPoint",
+      "FloorCFQuadraticOrders.rectAttractPoint",
+      "FloorCFQuadraticOrders.ObliqueTerminates",
+      "FloorCFQuadraticOrders.obliqueOrbit"
+    ],
+    "domain_model_surface": [
+      "FloorCFQuadraticOrders.rectFloor",
+      "FloorCFQuadraticOrders.RectElem",
+      "FloorCFQuadraticOrders.rectToComplex",
+      "FloorCFQuadraticOrders.rectStep",
+      "FloorCFQuadraticOrders.rectInv",
+      "FloorCFQuadraticOrders.rectNorm",
+      "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq",
+      "FloorCFQuadraticOrders.rectFrac",
+      "FloorCFQuadraticOrders.obliqueFloor",
+      "FloorCFQuadraticOrders.ObliqueElem",
+      "FloorCFQuadraticOrders.obliqueToComplex",
+      "FloorCFQuadraticOrders.obliqueStep",
+      "FloorCFQuadraticOrders.obliqueInv",
+      "FloorCFQuadraticOrders.obliqueNorm",
+      "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq",
+      "FloorCFQuadraticOrders.obliqueFrac",
+      "FloorCFQuadraticOrders.RectTerminates",
+      "FloorCFQuadraticOrders.rectOrbit",
+      "FloorCFQuadraticOrders.rectTailStep",
+      "FloorCFQuadraticOrders.parabolicPoint",
+      "FloorCFQuadraticOrders.rectAttractPoint",
+      "FloorCFQuadraticOrders.ObliqueTerminates",
+      "FloorCFQuadraticOrders.obliqueOrbit"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "shadows_library_name",
+        "declaration": "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq",
+        "details": [
+          "decEq"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "shadows_library_name",
+        "declaration": "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq",
+        "details": [
+          "decEq"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.obliqueInv",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "FloorCFQuadraticOrders.obliqueToComplex",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex",
+          "Inv.inv",
+          "Inv.inv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.oblique_d11_six_cycle",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.parabolicPoint",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "FloorCFQuadraticOrders.rectAttractPoint",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rectInv",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "FloorCFQuadraticOrders.rectRepelPoint",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "FloorCFQuadraticOrders.rectToComplex",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "FloorCFQuadraticOrders.rectToComplex_rectStep",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rect_elliptic_classification",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rect_elliptic_infinitely_many_disjoint_cycles",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rect_elliptic_mobius_period",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueInv",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueInv_pos",
+        "statement": "FloorCFQuadraticOrders.obliqueInv 3 { s := 9 / 10, t := 2 / 5 } = { s := 50 / 93, t := -40 / 93 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "FloorCFQuadraticOrders.rectTerminates_of_real_nonvacuous",
+        "statement": "∃ (d : ℕ) (s : ℚ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectNorm",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectNorm_pos",
+        "statement": "FloorCFQuadraticOrders.rectNorm 1 { s := 3 / 4, t := 1 / 2 } = 13 / 16"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectOrbit",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectOrbit_pos",
+        "statement": "FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 1 = some { s := 12 / 13, t := -8 / 13 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem"
+        ],
+        "name": "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous",
+        "statement": "∃ (z₀ : FloorCFQuadraticOrders.ObliqueElem), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem"
+        ],
+        "name": "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous",
+        "statement": "∃ (z₀ : FloorCFQuadraticOrders.ObliqueElem), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectTailStep",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectTailStep_pos",
+        "statement": "FloorCFQuadraticOrders.rectTailStep 3 { s := 1 / 2, t := -1 / 2 } = { s := 1 / 2, t := -1 / 2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueInfinite",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_ObliqueInfinite_neg",
+        "statement": "¬FloorCFQuadraticOrders.ObliqueInfinite 2 { s := 1, t := -2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectStep",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectStep_ne_none",
+        "statement": "FloorCFQuadraticOrders.rectStep 1 { s := 3 / 4, t := -1 / 2 } ≠ none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectInv",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectInv_pos",
+        "statement": "FloorCFQuadraticOrders.rectInv 1 { s := 3 / 4, t := 1 / 2 } = { s := 12 / 13, t := -8 / 13 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueTerminates",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_ObliqueTerminates_pos",
+        "statement": "FloorCFQuadraticOrders.ObliqueTerminates 2 { s := 1, t := -2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.ObliqueElem.mk",
+          "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_pos",
+        "statement": "decide ({ s := 1, t := 0 } = { s := 1, t := 0 }) = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectStep",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectStep_pos",
+        "statement": "FloorCFQuadraticOrders.rectStep 1 { s := 3 / 4, t := -1 / 2 } = some { s := 12 / 13, t := -8 / 13 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectOrbit",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectOrbit_neg",
+        "statement": "FloorCFQuadraticOrders.rectOrbit 1 { s := 2, t := -3 } 1 = none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.parabolicPoint",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_parabolicPoint_neg",
+        "statement": "FloorCFQuadraticOrders.parabolicPoint { s := 0, t := -1 } ≠ { s := 0, t := -1 / 2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.RectElem.s",
+          "FloorCFQuadraticOrders.RectElem.t"
+        ],
+        "name": "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant_nonvacuous",
+        "statement": "∃ (u : FloorCFQuadraticOrders.RectElem) (_ : 0 ≤ u.s) (_ : u.t < -1 / 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.RectElem.mk",
+          "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_pos",
+        "statement": "decide ({ s := 1, t := 0 } = { s := 1, t := 0 }) = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectStep",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectStep_neg",
+        "statement": "FloorCFQuadraticOrders.rectStep 1 { s := 2, t := -3 } = none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueInfinite",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_ObliqueInfinite_pos",
+        "statement": "FloorCFQuadraticOrders.ObliqueInfinite 3 { s := -1 / 10, t := -3 / 5 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem"
+        ],
+        "name": "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous",
+        "statement": "∃ (z : FloorCFQuadraticOrders.RectElem), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectToComplex",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectToComplex_pos",
+        "statement": "FloorCFQuadraticOrders.rectToComplex 1 { s := 3, t := 4 } = 3 + 4 * Complex.I"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.obliqueNorm",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueNorm_neg",
+        "statement": "FloorCFQuadraticOrders.obliqueNorm 2 { s := 1, t := 1 } ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectRepelPoint",
+          "FloorCFQuadraticOrders.rectAttractPoint"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectRepelPoint_neg",
+        "statement": "FloorCFQuadraticOrders.rectRepelPoint 5 ≠ FloorCFQuadraticOrders.rectAttractPoint 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectAttractPoint"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectAttractPoint_pos",
+        "statement": "(FloorCFQuadraticOrders.rectAttractPoint 5).re = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem"
+        ],
+        "name": "FloorCFQuadraticOrders.rect_eventually_constant_digit_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 1 ≤ d) (z₀ : FloorCFQuadraticOrders.RectElem), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectFrac",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectFrac_pos",
+        "statement": "FloorCFQuadraticOrders.rectFrac { s := 3 / 4, t := -1 / 2 } = { s := 3 / 4, t := 1 / 2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.obliqueFloor",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueFloor_neg",
+        "statement": "FloorCFQuadraticOrders.obliqueFloor { s := -1 / 10, t := -3 / 5 } ≠ (0, -1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectInv",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectInv_neg",
+        "statement": "FloorCFQuadraticOrders.rectInv 1 { s := 3 / 4, t := 1 / 2 } ≠ { s := 3 / 4, t := -1 / 2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectOrbit",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectOrbit_ne_none",
+        "statement": "FloorCFQuadraticOrders.rectOrbit 1 { s := 3 / 4, t := -1 / 2 } 1 ≠ none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectRepelPoint"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectRepelPoint_pos",
+        "statement": "(FloorCFQuadraticOrders.rectRepelPoint 5).re = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueStep",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueStep_neg",
+        "statement": "FloorCFQuadraticOrders.obliqueStep 2 { s := 1, t := -2 } = none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectFloor",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectFloor_neg",
+        "statement": "FloorCFQuadraticOrders.rectFloor { s := 3 / 4, t := -1 / 2 } ≠ (0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueOrbit",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueOrbit_neg",
+        "statement": "FloorCFQuadraticOrders.obliqueOrbit 2 { s := 1, t := -2 } 1 = none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueOrbit",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueOrbit_pos",
+        "statement": "FloorCFQuadraticOrders.obliqueOrbit 3 { s := -1 / 10, t := -3 / 5 } 1 = some { s := 50 / 93, t := -40 / 93 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectTerminates",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_RectTerminates_pos",
+        "statement": "FloorCFQuadraticOrders.RectTerminates 1 { s := 2, t := -3 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectTailStep",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectTailStep_neg",
+        "statement": "FloorCFQuadraticOrders.rectTailStep 1 { s := 3 / 4, t := -1 / 2 } ≠ { s := 3 / 4, t := -1 / 2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectAttractPoint"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectAttractPoint_neg",
+        "statement": "FloorCFQuadraticOrders.rectAttractPoint 5 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectTerminates",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_RectTerminates_neg",
+        "statement": "¬FloorCFQuadraticOrders.RectTerminates 1 { s := 3 / 4, t := -1 / 2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.obliqueToComplex",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueToComplex_neg",
+        "statement": "FloorCFQuadraticOrders.obliqueToComplex 2 { s := 1, t := 0 } ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueInv",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueInv_neg",
+        "statement": "FloorCFQuadraticOrders.obliqueInv 3 { s := 9 / 10, t := 2 / 5 } ≠ { s := 0, t := 0 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueStep"
+        ],
+        "name": "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep_nonvacuous",
+        "statement": "∃ (c : ℕ) (_ : 1 ≤ c) (z : FloorCFQuadraticOrders.ObliqueElem) (z' : FloorCFQuadraticOrders.ObliqueElem) (_ : FloorCFQuadraticOrders.obliqueStep c z = some z'), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem"
+        ],
+        "name": "FloorCFQuadraticOrders.rect_hyperbolic_convergence_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 5 ≤ d) (z : FloorCFQuadraticOrders.RectElem), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectNorm",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectNorm_neg",
+        "statement": "FloorCFQuadraticOrders.rectNorm 1 { s := 3 / 4, t := 1 / 2 } ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem"
+        ],
+        "name": "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
+        "statement": "∃ (z : FloorCFQuadraticOrders.RectElem), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.RectElem.s",
+          "FloorCFQuadraticOrders.RectElem.t"
+        ],
+        "name": "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 5 ≤ d) (z : FloorCFQuadraticOrders.RectElem) (_ : 0 ≤ z.s) (_ : z.s < 1) (_ : -1 / 2 ≤ z.t) (_ : z.t < 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.obliqueNorm",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueNorm_pos",
+        "statement": "FloorCFQuadraticOrders.obliqueNorm 2 { s := 1, t := 1 } = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.ObliqueElem.mk",
+          "FloorCFQuadraticOrders.instDecidableEqObliqueElem.decEq"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_neg",
+        "statement": "decide ({ s := 1, t := 0 } = { s := 0, t := 1 }) ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.obliqueFloor",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueFloor_pos",
+        "statement": "FloorCFQuadraticOrders.obliqueFloor { s := -1 / 10, t := -3 / 5 } = (-1, -1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectFloor",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectFloor_pos",
+        "statement": "FloorCFQuadraticOrders.rectFloor { s := 3 / 4, t := -1 / 2 } = (0, -1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.RectElem.mk",
+          "FloorCFQuadraticOrders.instDecidableEqRectElem.decEq"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_neg",
+        "statement": "decide ({ s := 1, t := 0 } = { s := 0, t := 1 }) ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueOrbit",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueOrbit_ne_none",
+        "statement": "FloorCFQuadraticOrders.obliqueOrbit 3 { s := -1 / 10, t := -3 / 5 } 1 ≠ none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem"
+        ],
+        "name": "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
+        "statement": "∃ (z : FloorCFQuadraticOrders.RectElem), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness_nonvacuous",
+        "statement": "∃ (n : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectStep"
+        ],
+        "name": "FloorCFQuadraticOrders.rectToComplex_rectStep_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 1 ≤ d) (z : FloorCFQuadraticOrders.RectElem) (z' : FloorCFQuadraticOrders.RectElem) (_ : FloorCFQuadraticOrders.rectStep d z = some z'), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.rectToComplex",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectToComplex_neg",
+        "statement": "FloorCFQuadraticOrders.rectToComplex 1 { s := 3, t := 4 } ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.obliqueToComplex",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueToComplex_pos",
+        "statement": "FloorCFQuadraticOrders.obliqueToComplex 2 { s := 1, t := 0 } = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueFrac",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueFrac_pos",
+        "statement": "FloorCFQuadraticOrders.obliqueFrac { s := -1 / 10, t := -3 / 5 } = { s := 9 / 10, t := 2 / 5 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectInfinite",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_RectInfinite_pos",
+        "statement": "FloorCFQuadraticOrders.RectInfinite 1 { s := 3 / 4, t := -1 / 2 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueStep",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueStep_pos",
+        "statement": "FloorCFQuadraticOrders.obliqueStep 3 { s := -1 / 10, t := -3 / 5 } = some { s := 50 / 93, t := -40 / 93 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.parabolicPoint",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_parabolicPoint_pos",
+        "statement": "FloorCFQuadraticOrders.parabolicPoint { s := 0, t := -1 } = { s := 0, t := -1 / 4 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueFrac",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueFrac_neg",
+        "statement": "FloorCFQuadraticOrders.obliqueFrac { s := -1 / 10, t := -3 / 5 } ≠ { s := 0, t := 0 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueElem",
+          "FloorCFQuadraticOrders.obliqueStep",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_obliqueStep_ne_none",
+        "statement": "FloorCFQuadraticOrders.obliqueStep 3 { s := -1 / 10, t := -3 / 5 } ≠ none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectElem",
+          "FloorCFQuadraticOrders.rectFrac",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_rectFrac_neg",
+        "statement": "FloorCFQuadraticOrders.rectFrac { s := 3 / 4, t := -1 / 2 } ≠ { s := 0, t := 0 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.RectInfinite",
+          "FloorCFQuadraticOrders.RectElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_RectInfinite_neg",
+        "statement": "¬FloorCFQuadraticOrders.RectInfinite 1 { s := 2, t := -3 }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "FloorCFQuadraticOrders.ObliqueTerminates",
+          "FloorCFQuadraticOrders.ObliqueElem.mk"
+        ],
+        "name": "FloorCFQuadraticOrders.sanity_ObliqueTerminates_neg",
+        "statement": "¬FloorCFQuadraticOrders.ObliqueTerminates 3 { s := -1 / 10, t := -3 / 5 }"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "FloorCFQuadraticOrders.sanity_ObliqueTerminates_pos",
+        "FloorCFQuadraticOrders.sanity_RectTerminates_pos",
+        "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_pos",
+        "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_pos",
+        "FloorCFQuadraticOrders.sanity_obliqueFloor_pos",
+        "FloorCFQuadraticOrders.sanity_obliqueFrac_pos",
+        "FloorCFQuadraticOrders.sanity_obliqueInv_pos",
+        "FloorCFQuadraticOrders.sanity_obliqueNorm_pos",
+        "FloorCFQuadraticOrders.sanity_obliqueOrbit_neg",
+        "FloorCFQuadraticOrders.sanity_obliqueOrbit_pos",
+        "FloorCFQuadraticOrders.sanity_obliqueStep_neg",
+        "FloorCFQuadraticOrders.sanity_obliqueStep_pos",
+        "FloorCFQuadraticOrders.sanity_obliqueToComplex_pos",
+        "FloorCFQuadraticOrders.sanity_parabolicPoint_pos",
+        "FloorCFQuadraticOrders.sanity_rectAttractPoint_pos",
+        "FloorCFQuadraticOrders.sanity_rectFloor_pos",
+        "FloorCFQuadraticOrders.sanity_rectFrac_pos",
+        "FloorCFQuadraticOrders.sanity_rectInv_pos",
+        "FloorCFQuadraticOrders.sanity_rectNorm_pos",
+        "FloorCFQuadraticOrders.sanity_rectOrbit_neg",
+        "FloorCFQuadraticOrders.sanity_rectOrbit_pos",
+        "FloorCFQuadraticOrders.sanity_rectStep_neg",
+        "FloorCFQuadraticOrders.sanity_rectStep_pos",
+        "FloorCFQuadraticOrders.sanity_rectTailStep_pos",
+        "FloorCFQuadraticOrders.sanity_rectToComplex_pos"
+      ],
+      "negative": [
+        "FloorCFQuadraticOrders.sanity_ObliqueTerminates_neg",
+        "FloorCFQuadraticOrders.sanity_RectTerminates_neg",
+        "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_neg",
+        "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_neg",
+        "FloorCFQuadraticOrders.sanity_obliqueFloor_neg",
+        "FloorCFQuadraticOrders.sanity_obliqueFrac_neg",
+        "FloorCFQuadraticOrders.sanity_obliqueInv_neg",
+        "FloorCFQuadraticOrders.sanity_obliqueNorm_neg",
+        "FloorCFQuadraticOrders.sanity_obliqueOrbit_ne_none",
+        "FloorCFQuadraticOrders.sanity_obliqueStep_ne_none",
+        "FloorCFQuadraticOrders.sanity_obliqueToComplex_neg",
+        "FloorCFQuadraticOrders.sanity_parabolicPoint_neg",
+        "FloorCFQuadraticOrders.sanity_rectAttractPoint_neg",
+        "FloorCFQuadraticOrders.sanity_rectFloor_neg",
+        "FloorCFQuadraticOrders.sanity_rectFrac_neg",
+        "FloorCFQuadraticOrders.sanity_rectInv_neg",
+        "FloorCFQuadraticOrders.sanity_rectNorm_neg",
+        "FloorCFQuadraticOrders.sanity_rectOrbit_ne_none",
+        "FloorCFQuadraticOrders.sanity_rectRepelPoint_neg",
+        "FloorCFQuadraticOrders.sanity_rectStep_ne_none",
+        "FloorCFQuadraticOrders.sanity_rectTailStep_neg",
+        "FloorCFQuadraticOrders.sanity_rectToComplex_neg"
+      ]
+    }
+  }
+}
