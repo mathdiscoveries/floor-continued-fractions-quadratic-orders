@@ -8,7 +8,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "description": "Pure-kernel Lean 4 formalization of coordinate-floor continued fractions z -> 1/(z - floor(z)) over rectangular imaginary quadratic orders Z[sqrt(-d)] (d >= 1) and oblique half-integral orders Z[(-1 + sqrt(-(4c - 1)))/2] (c = 1, 2, 3). Proves eventual constant digit -sqrt(-d) for all d >= 1, complete elliptic/parabolic/hyperbolic classification, universal termination at discriminants -3 and -7, and an explicit 6-cycle at discriminant -11. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Pure-kernel Lean 4 formalization of coordinate-floor continued fractions z -> 1/(z - floor(z)) over rectangular imaginary quadratic orders Z[sqrt(-d)] (d >= 1) and oblique half-integral orders Z[(-1 + sqrt(-(4c - 1)))/2] (c = 1, 2, 3). Proves that for all d >= 1 every rectangular expansion either terminates in Z[sqrt(-d)] or eventually produces only the constant digit -sqrt(-d), complete elliptic/parabolic/hyperbolic classification, universal termination at discriminants -3 and -7, and an explicit 6-cycle at discriminant -11. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "keywords": [
     "Lean 4",
     "formalization",
