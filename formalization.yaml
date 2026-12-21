@@ -35,7 +35,7 @@ sources:
     authors:
       - "Tyler B. Hughes"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/floor-continued-fractions-quadratic-orders"
+    location: "https://doi.org/10.5281/zenodo.25490570"
     relationship: other
     author_endorsement: participated
     note: >-
@@ -45,6 +45,8 @@ sources:
       orders Z[sqrt(-d)] (d >= 1) and oblique half-integral orders
       Z[(-1 + sqrt(-(4c - 1)))/2] (c = 1, 2, 3). AI systems generated and
       checked this work. No human mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/floor-continued-fractions-quadratic-orders.
+    id: "https://doi.org/10.5281/zenodo.25490570"
   - title: "Über die Entwicklung complexer Grössen in Kettenbrüche"
     authors:
       - "A. Hurwitz"
