@@ -1,0 +1,391 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "d1_cycle_a_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d1_cycle_b_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d1_cycles_disjoint",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "elliptic_families_disjoint",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parabolic_linear_denom_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rect_grid_all_classified",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "descent_trace_enters_tail",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "oblique_d7_all_28_vertices_nonpos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "oblique_d7_strict_five_branches",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "oblique_d3_all_terminate_strict_norm",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "oblique_d7_all_terminate_potential_p",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "oblique_d7_has_norm_increases",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_step_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_step_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_step_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_step_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_step_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_step_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_returns_to_z0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_six_distinct",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d11_norm_product_one",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "grid_d_max",
+      "note": "input_param: maximum rectangular d in grid census",
+      "raw": "8"
+    },
+    {
+      "key": "grid_den",
+      "note": "input_param: denominator in rectangular grid census",
+      "raw": "12"
+    },
+    {
+      "key": "oblique_grid_den",
+      "note": "input_param: denominator in oblique grid census",
+      "raw": "12"
+    },
+    {
+      "key": "parabolic_check_n",
+      "note": "input_param: parabolic witness steps checked",
+      "raw": "20"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "d11_cycle_table": "$0$ & $(-\\tfrac{1}{10}, -\\tfrac{3}{5})$ & $(-1, -1)$ & $\\tfrac{93}{100}$ \\\\\n$1$ & $(\\tfrac{50}{93}, -\\tfrac{40}{93})$ & $(0, -1)$ & $\\tfrac{89}{93}$ \\\\\n$2$ & $(-\\tfrac{3}{89}, -\\tfrac{53}{89})$ & $(-1, -1)$ & $\\tfrac{92}{89}$ \\\\\n$3$ & $(\\tfrac{25}{46}, -\\tfrac{9}{23})$ & $(0, -1)$ & $\\tfrac{99}{92}$ \\\\\n$4$ & $(-\\tfrac{2}{33}, -\\tfrac{56}{99})$ & $(-1, -1)$ & $\\tfrac{103}{99}$ \\\\\n$5$ & $(\\tfrac{50}{103}, -\\tfrac{43}{103})$ & $(0, -1)$ & $\\tfrac{100}{103}$ \\\\",
+    "oblique_branches_table": "$1$ & $-1$ & $0$ & $0$ & $-1$ & $0$ \\\\\n$1$ & $0$ & $0$ & $-1$ & $0$ & $0$ \\\\\n$1$ & $1$ & $-1$ & $-4$ & $0$ & $-2$ \\\\\n$2$ & $-2$ & $-4$ & $-3$ & $-2$ & $0$ \\\\\n$2$ & $-1$ & $-3$ & $-4$ & $0$ & $0$ \\\\\n$2$ & $0$ & $-4$ & $-6$ & $0$ & $-1$ \\\\\n$2$ & $1$ & $-6$ & $-10$ & $-1$ & $-4$ \\\\",
+    "rect_summary_table": "$1$ & Elliptic & $125$ & $19$ & $12$ & 3-cycles \\\\\n$2$ & Elliptic & $115$ & $29$ & $12$ & 4-cycles \\\\\n$3$ & Elliptic & $83$ & $61$ & $19$ & 6-cycles / fixed \\\\\n$4$ & Parabolic & $16$ & $128$ & $6$ & $-i$ / half-strip \\\\\n$5$ & Hyperbolic & $16$ & $128$ & $5$ & trap strip $\\to z^*$ \\\\\n$6$ & Hyperbolic & $14$ & $130$ & $5$ & trap strip $\\to z^*$ \\\\\n$7$ & Hyperbolic & $13$ & $131$ & $5$ & trap strip $\\to z^*$ \\\\\n$8$ & Hyperbolic & $13$ & $131$ & $5$ & trap strip $\\to z^*$ \\\\"
+  },
+  "values": {
+    "d11_cycle_period": {
+      "auxiliary": false,
+      "key": "d11_cycle_period",
+      "note": "Period of verified oblique cycle at Delta = -11",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "d1_c1_z0": {
+      "auxiliary": false,
+      "key": "d1_c1_z0",
+      "note": "d=1 cycle 1 start",
+      "ratio": null,
+      "raw": "(3/4, -1/2)",
+      "tex": "(\\tfrac{3}{4}, -\\tfrac{1}{2})",
+      "word": null
+    },
+    "d1_c1_z1": {
+      "auxiliary": false,
+      "key": "d1_c1_z1",
+      "note": "d=1 cycle 1 step 1",
+      "ratio": null,
+      "raw": "(12/13, -8/13)",
+      "tex": "(\\tfrac{12}{13}, -\\tfrac{8}{13})",
+      "word": null
+    },
+    "d1_c1_z2": {
+      "auxiliary": false,
+      "key": "d1_c1_z2",
+      "note": "d=1 cycle 1 step 2",
+      "ratio": null,
+      "raw": "(12/13, -5/13)",
+      "tex": "(\\tfrac{12}{13}, -\\tfrac{5}{13})",
+      "word": null
+    },
+    "d1_c2_z0": {
+      "auxiliary": false,
+      "key": "d1_c2_z0",
+      "note": "d=1 cycle 2 start",
+      "ratio": null,
+      "raw": "(2/3, -1/2)",
+      "tex": "(\\tfrac{2}{3}, -\\tfrac{1}{2})",
+      "word": null
+    },
+    "d1_c2_z1": {
+      "auxiliary": false,
+      "key": "d1_c2_z1",
+      "note": "d=1 cycle 2 step 1",
+      "ratio": null,
+      "raw": "(24/25, -18/25)",
+      "tex": "(\\tfrac{24}{25}, -\\tfrac{18}{25})",
+      "word": null
+    },
+    "d1_c2_z2": {
+      "auxiliary": false,
+      "key": "d1_c2_z2",
+      "note": "d=1 cycle 2 step 2",
+      "ratio": null,
+      "raw": "(24/25, -7/25)",
+      "tex": "(\\tfrac{24}{25}, -\\tfrac{7}{25})",
+      "word": null
+    },
+    "elliptic_fam_samples": {
+      "auxiliary": false,
+      "key": "elliptic_fam_samples",
+      "note": "Disjoint rational cycles checked in elliptic families",
+      "ratio": null,
+      "raw": "77",
+      "tex": "77",
+      "word": "seventy-seven"
+    },
+    "grid_d_max": {
+      "auxiliary": false,
+      "key": "grid_d_max",
+      "note": "input_param: maximum rectangular d in grid census",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "grid_den": {
+      "auxiliary": false,
+      "key": "grid_den",
+      "note": "input_param: denominator in rectangular grid census",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "grid_points_per_d": {
+      "auxiliary": false,
+      "key": "grid_points_per_d",
+      "note": "Rational grid points tested per d",
+      "ratio": null,
+      "raw": "144",
+      "tex": "144",
+      "word": "one hundred forty-four"
+    },
+    "oblique_branch_count": {
+      "auxiliary": false,
+      "key": "oblique_branch_count",
+      "note": "Seven residual affine branches for Delta = -7",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "oblique_d3_max_steps": {
+      "auxiliary": false,
+      "key": "oblique_d3_max_steps",
+      "note": "Max steps to termination on Delta = -3 grid",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "oblique_d7_max_steps": {
+      "auxiliary": false,
+      "key": "oblique_d7_max_steps",
+      "note": "Max steps to termination on Delta = -7 grid",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "oblique_d7_norm_inc": {
+      "auxiliary": false,
+      "key": "oblique_d7_norm_inc",
+      "note": "Observed steps with H_next > H on Delta = -7 grid",
+      "ratio": null,
+      "raw": "102",
+      "tex": "102",
+      "word": "one hundred two"
+    },
+    "oblique_grid_den": {
+      "auxiliary": false,
+      "key": "oblique_grid_den",
+      "note": "input_param: denominator in oblique grid census",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "oblique_grid_points": {
+      "auxiliary": false,
+      "key": "oblique_grid_points",
+      "note": "Points tested in each oblique order c = 1, 2",
+      "ratio": null,
+      "raw": "144",
+      "tex": "144",
+      "word": "one hundred forty-four"
+    },
+    "oblique_vertex_count": {
+      "auxiliary": false,
+      "key": "oblique_vertex_count",
+      "note": "Corner evaluations across the 7 branches",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "parabolic_check_n": {
+      "auxiliary": false,
+      "key": "parabolic_check_n",
+      "note": "input_param: parabolic witness steps checked",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "parabolic_z_n_den": {
+      "auxiliary": false,
+      "key": "parabolic_z_n_den",
+      "note": "Reduced denominator of z_20 on parabolic witness",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "rect_total_inf": {
+      "auxiliary": false,
+      "key": "rect_total_inf",
+      "note": "Infinite-tail rectangular orbits in grid census",
+      "ratio": null,
+      "raw": "757",
+      "tex": "757",
+      "word": "seven hundred fifty-seven"
+    },
+    "rect_total_orbits": {
+      "auxiliary": false,
+      "key": "rect_total_orbits",
+      "note": "Total rectangular orbits verified across d=1..8",
+      "ratio": null,
+      "raw": "1152",
+      "tex": "1152",
+      "word": "one thousand one hundred fifty-two"
+    },
+    "rect_total_term": {
+      "auxiliary": false,
+      "key": "rect_total_term",
+      "note": "Terminating rectangular orbits in grid census",
+      "ratio": null,
+      "raw": "395",
+      "tex": "395",
+      "word": "three hundred ninety-five"
+    },
+    "trace_entry_e": {
+      "auxiliary": false,
+      "key": "trace_entry_e",
+      "note": "Negative locked energy E_n in descent trace",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "trace_entry_step": {
+      "auxiliary": false,
+      "key": "trace_entry_step",
+      "note": "Step crossing E_n < 0 into constant-digit trap",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "trace_init_e": {
+      "auxiliary": false,
+      "key": "trace_init_e",
+      "note": "Initial vertical energy E_0 of descent trace",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "trace_init_h": {
+      "auxiliary": false,
+      "key": "trace_init_h",
+      "note": "Initial height H_0 of descent trace",
+      "ratio": null,
+      "raw": "49",
+      "tex": "49",
+      "word": "forty-nine"
+    },
+    "trace_z0": {
+      "auxiliary": false,
+      "key": "trace_z0",
+      "note": "d=5 descent trace starting point",
+      "ratio": null,
+      "raw": "(0, -6/7)",
+      "tex": "(0, -\\tfrac{6}{7})",
+      "word": null
+    }
+  }
+}
