@@ -50,6 +50,8 @@ design.
 - **S. G. Dani and A. Nogueira (2014)**, *Continued fractions for complex numbers and values of binary quadratic forms*, *Trans. Amer. Math. Soc.* 366(7), 3553–3583, `doi:10.1090/S0002-9947-2014-06003-0`, `arXiv:1102.3754` (read in full): systematic study of complex continued fraction algorithms and convergence properties.
 - **C. Kalle, F. M. Sélley, and J. M. Thuswaldner (2025)**, *A finiteness condition for complex continued fraction algorithms*, *Proc. Amer. Math. Soc.*, `doi:10.1090/proc/17380`, `arXiv:2406.18689` (read in full): finiteness criteria for complex continued fraction maps over imaginary quadratic fields.
 - **H. Nakada, R. Natsui, and M. Toyosumi (2025)**, *On continued fraction maps associated with a submodule of $\mathcal{O}(\sqrt{-3})$*, `arXiv:2503.16077` (read in full): complex continued fraction maps on Eisenstein-integer submodules.
+- **C. O'Sullivan (2025)**, *Integer continued fractions for complex numbers*, `arXiv:2508.15078` (abstract read): complex integer continued fractions from the Lagrange–Gauss algorithm; related work, not used in the Lean development.
+- **I. Short, M. Stanier, M. van Son, and A. Zabolotskii (2026)**, *Optimal local convergence criteria for integer and Gaussian integer continued fractions*, `arXiv:2608.13199` (abstract read): local convergence criteria; related work, not used in the Lean development.
 
 ## Verification
 

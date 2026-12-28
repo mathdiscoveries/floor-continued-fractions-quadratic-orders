@@ -96,6 +96,27 @@ sources:
     note: >-
       Complex continued fraction maps associated with a submodule of
       O(sqrt(-3)) (arXiv:2503.16077 read in full).
+  - title: "Integer continued fractions for complex numbers"
+    authors:
+      - "C. O'Sullivan"
+    id: "https://arxiv.org/abs/2508.15078"
+    type: paper
+    location: "arXiv:2508.15078 (2025)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Abstract read. Complex integer continued fractions from the Lagrange-Gauss algorithm; named in the companion paper as related work, not used in the Lean development."
+  - title: "Optimal local convergence criteria for integer and Gaussian integer continued fractions"
+    authors:
+      - "I. Short"
+      - "M. Stanier"
+      - "M. van Son"
+      - "A. Zabolotskii"
+    id: "https://arxiv.org/abs/2608.13199"
+    type: paper
+    location: "arXiv:2608.13199 (2026)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Abstract read. Local convergence criteria for Gaussian integer continued fractions; named in the companion paper as related work, not used in the Lean development."
 
 related_formalizations: []
 
