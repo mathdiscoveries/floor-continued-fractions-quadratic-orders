@@ -53,10 +53,11 @@ design.
 - **C. O'Sullivan (2025)**, *Integer continued fractions for complex numbers*, `arXiv:2508.15078` (abstract read): complex integer continued fractions from the Lagrange–Gauss algorithm; related work, not used in the Lean development.
 - **I. Short, M. Stanier, M. van Son, and A. Zabolotskii (2026)**, *Optimal local convergence criteria for integer and Gaussian integer continued fractions*, `arXiv:2608.13199` (abstract read): local convergence criteria; related work, not used in the Lean development.
 
+
 ## Verification
 
 - `lake build FloorCFQuadraticOrders Challenge Solution`
 - `lake env lean FloorCFQuadraticOrders/Verify.lean`
 - `formalization.yaml` maps all 15 informal statements to their Lean declarations.
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.

@@ -34,9 +34,9 @@ sources:
   - title: "Floor Continued Fractions over Imaginary Quadratic Orders"
     authors:
       - "Tyler B. Hughes"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25490570"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
     note: >-
       Original formalization establishing 7 main theorems, 7 supporting
@@ -104,7 +104,10 @@ sources:
     location: "arXiv:2508.15078 (2025)"
     relationship: background
     author_endorsement: n/a
-    note: "Abstract read. Complex integer continued fractions from the Lagrange-Gauss algorithm; named in the companion paper as related work, not used in the Lean development."
+    note: >-
+      Abstract read. Complex integer continued fractions from the
+      Lagrange-Gauss algorithm; named in the companion paper as related
+      work, not used in the Lean development.
   - title: "Optimal local convergence criteria for integer and Gaussian integer continued fractions"
     authors:
       - "I. Short"
@@ -116,7 +119,10 @@ sources:
     location: "arXiv:2608.13199 (2026)"
     relationship: background
     author_endorsement: n/a
-    note: "Abstract read. Local convergence criteria for Gaussian integer continued fractions; named in the companion paper as related work, not used in the Lean development."
+    note: >-
+      Abstract read. Local convergence criteria for Gaussian integer
+      continued fractions; named in the companion paper as related
+      work, not used in the Lean development.
 
 related_formalizations: []
 
