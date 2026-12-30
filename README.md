@@ -52,7 +52,11 @@ design.
 - **H. Nakada, R. Natsui, and M. Toyosumi (2025)**, *On continued fraction maps associated with a submodule of $\mathcal{O}(\sqrt{-3})$*, `arXiv:2503.16077` (read in full): complex continued fraction maps on Eisenstein-integer submodules.
 - **C. O'Sullivan (2025)**, *Integer continued fractions for complex numbers*, `arXiv:2508.15078` (abstract read): complex integer continued fractions from the Lagrange–Gauss algorithm; related work, not used in the Lean development.
 - **I. Short, M. Stanier, M. van Son, and A. Zabolotskii (2026)**, *Optimal local convergence criteria for integer and Gaussian integer continued fractions*, `arXiv:2608.13199` (abstract read): local convergence criteria; related work, not used in the Lean development.
-
+- Daniel E. Martin, "Continued fractions over non-Euclidean imaginary quadratic rings" ([arXiv:1908.00121](https://arxiv.org/abs/1908.00121)).
+- Adam Abrams, "Finite partitions for several complex continued fraction algorithms" ([arXiv:1911.01999](https://arxiv.org/abs/1911.01999)).
+- Anton Lukyanenko, Joseph Vandehey, "Convergence of improper Iwasawa Continued Fractions" ([arXiv:2205.12801](https://arxiv.org/abs/2205.12801)).
+- Kangrae Park, "Borel--Bernstein, Hirst-type, and Legendre-type Theorems for Complex Continued Fractions over Imaginary Quadratic Fields" ([arXiv:2604.15293](https://arxiv.org/abs/2604.15293)).
+- François Morain, "Division algorithms for norm-Euclidean imaginary quadratic fields" ([arXiv:2604.19213](https://arxiv.org/abs/2604.19213)).
 
 ## Verification
 
@@ -60,4 +64,4 @@ design.
 - `lake env lean FloorCFQuadraticOrders/Verify.lean`
 - `formalization.yaml` maps all 15 informal statements to their Lean declarations.
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

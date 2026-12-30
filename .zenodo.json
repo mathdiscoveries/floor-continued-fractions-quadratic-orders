@@ -1,5 +1,5 @@
 {
-  "title": "Floor Continued Fractions over Imaginary Quadratic Orders (Lean 4 Formalization)",
+  "title": "Floor Continued Fractions over Imaginary Quadratic Orders",
   "upload_type": "software",
   "license": "Apache-2.0",
   "creators": [
@@ -55,6 +55,41 @@
     },
     {
       "identifier": "https://arxiv.org/abs/2503.16077",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2508.15078",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2608.13199",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1908.00121",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1911.01999",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2205.12801",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2604.15293",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2604.19213",
       "relation": "references",
       "resource_type": "publication-preprint"
     }

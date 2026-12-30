@@ -123,6 +123,52 @@ sources:
       Abstract read. Local convergence criteria for Gaussian integer
       continued fractions; named in the companion paper as related
       work, not used in the Lean development.
+  - title: "Continued fractions over non-Euclidean imaginary quadratic rings"
+    authors:
+      - "Daniel E. Martin"
+    id: "arXiv:1908.00121"
+    type: paper
+    location: "https://arxiv.org/abs/1908.00121"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Finite partitions for several complex continued fraction algorithms"
+    authors:
+      - "Adam Abrams"
+    id: "arXiv:1911.01999"
+    type: paper
+    location: "https://arxiv.org/abs/1911.01999"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Convergence of improper Iwasawa Continued Fractions"
+    authors:
+      - "Anton Lukyanenko"
+      - "Joseph Vandehey"
+    id: "arXiv:2205.12801"
+    type: paper
+    location: "https://arxiv.org/abs/2205.12801"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Borel--Bernstein, Hirst-type, and Legendre-type Theorems for Complex Continued Fractions over Imaginary Quadratic Fields"
+    authors:
+      - "Kangrae Park"
+    id: "arXiv:2604.15293"
+    type: paper
+    location: "https://arxiv.org/abs/2604.15293"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Division algorithms for norm-Euclidean imaginary quadratic fields"
+    authors:
+      - "François Morain"
+    id: "arXiv:2604.19213"
+    type: paper
+    location: "https://arxiv.org/abs/2604.19213"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
