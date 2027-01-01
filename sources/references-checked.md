@@ -9,7 +9,13 @@ Generated and checked by AI systems. No human mathematician has yet refereed the
 
 ## Earlier Lean-Stage Screening Notes (2026-12-15)
 
-The nine neighboring complex continued-fraction works below (distinct floor conventions or bases) were initially screened on 2026-12-15 from partial/abstract/bibliographic records and excluded from active Lean-stage references at that date under G4 route (b); the three arXiv papers above were subsequently read in full on 2026-12-16 for background comparison in `README.md`, `formalization.yaml`, and Draft 1 of the manuscript, while the remaining six works below remain uncited and unconsulted:
+The nine entries below name ten works on neighboring complex continued fractions, with other floor conventions or bases. They record which works were left out of the active Lean-stage references on 2026-12-15, after screening from partial, abstract, or bibliographic records. "Removed" and the reading depths below describe that date. Since then:
+
+- **Read in full and cited:** the three arXiv papers above (Kalle, Sélley, and Thuswaldner; Nakada, Natsui, and Toyosumi; Dani and Nogueira) were read in full on 2026-12-16 for background comparison in `README.md`, `formalization.yaml`, and Draft 1 of the manuscript.
+- **Cited later as background:** Abrams and Lukyanenko–Vandehey were added to `README.md` and `formalization.yaml` on 2026-12-30. At the 2026-12-15 screening, sections 2.1 and 4.6 of Abrams had been read, and Lukyanenko–Vandehey was unread background. The prior-work search of 2026-12-26 quotes passages from both.
+- **Not cited in `README.md` or `formalization.yaml`:** Cijsouw; Kaneiwa, Shiokawa, and Tamura; Shallit; Ei, Nakada, and Natsui; and Suer. Of these, the later prior-work searches read Shallit's thesis (2026-12-25, by text recognition of a scan) and passages of Cijsouw's thesis (2026-12-26).
+
+Entries as screened on 2026-12-15:
 
 - Kalle, Selley, and Thuswaldner (2025) — partial definitions/nearest theorems read; removed as unread-in-full background.
 - Cijsouw (2015) — partial definitions/nearest theorems read; removed as unread-in-full background.

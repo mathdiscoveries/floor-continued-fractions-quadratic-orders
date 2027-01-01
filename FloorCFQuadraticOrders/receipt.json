@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "FloorCFQuadraticOrders/Verify.lean",
-  "print_axioms_statements": 172,
+  "declarations_verified": 172,
+  "axioms_stdout_sha256": "034953e418224121fa93ab8e6dddecdfe7657d73f134c35a5e3cf7438f221dcf",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -467,608 +468,6 @@
     },
     "errors": []
   },
-  "target": "FloorCFQuadraticOrders",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "FloorCFQuadraticOrders/Sanity.lean",
-  "source_files": 8,
-  "sources_sha256": "d4c9901807a3e4b400ab509ba7f4d9dbd0b57481ebe67065e53b00d382de9de5",
-  "per_file_sha256": {
-    "FloorCFQuadraticOrders.lean": "cc0ead240647d23d776f3799734980c6c5425da856d392439331e0ab47bacbd1",
-    "FloorCFQuadraticOrders/ComplexEmbedding.lean": "b5e77bf00b2ca51532f6a643262116d45079a5348fa86d10b78ccb07abf5dc89",
-    "FloorCFQuadraticOrders/Defs.lean": "428d8c990e7c85ddcfde609696ff3bb6154b114d270254a8eff87928c78dfdb6",
-    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": "069f7107779090a5d4265313e2c929115eea5069801e47541e5a674b2465f5cb",
-    "FloorCFQuadraticOrders/ObliqueDescent.lean": "3ebadf3ffe94bdc361c5ea9fd7dd2d9053d36c0b30152a7ba2ad5d577f98e7d9",
-    "FloorCFQuadraticOrders/RectDescent.lean": "0a3ef7c66f50b961e384bf695c35890277762d10c103835f5df27593946cae09",
-    "FloorCFQuadraticOrders/Sanity.lean": "07bc91ca2565f4fd208d88947af7fdf7f1911b777de085b5634585769484b85b",
-    "FloorCFQuadraticOrders/Verify.lean": "a486bb29a4ca2005d14f5ad35993e780bf99dd281090ef0772ebaa661a930480"
-  },
-  "inputs_sha256": {
-    "FloorCFQuadraticOrders/Verify.lean": "a486bb29a4ca2005d14f5ad35993e780bf99dd281090ef0772ebaa661a930480",
-    "FloorCFQuadraticOrders.lean": "cc0ead240647d23d776f3799734980c6c5425da856d392439331e0ab47bacbd1",
-    "FloorCFQuadraticOrders/ComplexEmbedding.lean": "b5e77bf00b2ca51532f6a643262116d45079a5348fa86d10b78ccb07abf5dc89",
-    "FloorCFQuadraticOrders/Defs.lean": "428d8c990e7c85ddcfde609696ff3bb6154b114d270254a8eff87928c78dfdb6",
-    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": "069f7107779090a5d4265313e2c929115eea5069801e47541e5a674b2465f5cb",
-    "FloorCFQuadraticOrders/ObliqueDescent.lean": "3ebadf3ffe94bdc361c5ea9fd7dd2d9053d36c0b30152a7ba2ad5d577f98e7d9",
-    "FloorCFQuadraticOrders/RectDescent.lean": "0a3ef7c66f50b961e384bf695c35890277762d10c103835f5df27593946cae09",
-    "FloorCFQuadraticOrders/Sanity.lean": "07bc91ca2565f4fd208d88947af7fdf7f1911b777de085b5634585769484b85b",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "37bf80cc39e83874f62b3d1f7283bea89a42115c19c187c18fde1257f0477f19"
-  },
-  "per_file_code_signatures": {
-    "FloorCFQuadraticOrders.lean": {
-      "code_sha256": "904a6c3452d9f6c08d9903bb7852cec06ffdd2f9060881e4330775288acf0399",
-      "code_lines": 7,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorCFQuadraticOrders/ComplexEmbedding.lean": {
-      "code_sha256": "144cdb99548239b52a5aba65974dfdf4893505110c5b36e53ad5ed05facfda05",
-      "code_lines": 187,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorCFQuadraticOrders/Defs.lean": {
-      "code_sha256": "420497c83e383a7dc9ed93ee9403a6a43f993e09dbdb5f8d6a69cd22c7ba3da9",
-      "code_lines": 70,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "mod_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": {
-      "code_sha256": "ad77222465ac6cc7a35447464f249541ddbe68ea0d4583879b62dcd46bb9573e",
-      "code_lines": 1700,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          168,
-          false,
-          "mod_doc"
-        ],
-        [
-          546,
-          false,
-          "decl_doc"
-        ],
-        [
-          569,
-          false,
-          "decl_doc"
-        ],
-        [
-          619,
-          false,
-          "decl_doc"
-        ],
-        [
-          980,
-          false,
-          "mod_doc"
-        ],
-        [
-          1064,
-          false,
-          "decl_doc"
-        ],
-        [
-          1114,
-          false,
-          "decl_doc"
-        ],
-        [
-          1300,
-          false,
-          "decl_doc"
-        ],
-        [
-          1371,
-          false,
-          "mod_doc"
-        ],
-        [
-          1454,
-          false,
-          "decl_doc"
-        ],
-        [
-          1500,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorCFQuadraticOrders/ObliqueDescent.lean": {
-      "code_sha256": "293d607f2b328b8ba7624746c9483886834304f91ee0719e0b2272bec2d775d6",
-      "code_lines": 817,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "mod_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ],
-        [
-          246,
-          false,
-          "mod_doc"
-        ],
-        [
-          246,
-          false,
-          "decl_doc"
-        ],
-        [
-          274,
-          false,
-          "decl_doc"
-        ],
-        [
-          681,
-          false,
-          "mod_doc"
-        ],
-        [
-          681,
-          false,
-          "decl_doc"
-        ],
-        [
-          733,
-          false,
-          "mod_doc"
-        ],
-        [
-          733,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorCFQuadraticOrders/RectDescent.lean": {
-      "code_sha256": "66382d71654214878df174a413122febb114d006368ae1b491b08da5cd33d8f7",
-      "code_lines": 608,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          82,
-          false,
-          "mod_doc"
-        ],
-        [
-          155,
-          false,
-          "decl_doc"
-        ],
-        [
-          157,
-          false,
-          "mod_doc"
-        ],
-        [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          159,
-          false,
-          "decl_doc"
-        ],
-        [
-          161,
-          false,
-          "decl_doc"
-        ],
-        [
-          164,
-          false,
-          "decl_doc"
-        ],
-        [
-          166,
-          false,
-          "decl_doc"
-        ],
-        [
-          172,
-          false,
-          "decl_doc"
-        ],
-        [
-          276,
-          false,
-          "mod_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorCFQuadraticOrders/Sanity.lean": {
-      "code_sha256": "7a9d44df8b6b2cd4b604fc267d6468452a600c2a1e96f7f46e77f54152aef23e",
-      "code_lines": 228,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          157,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FloorCFQuadraticOrders/Verify.lean": {
-      "code_sha256": "439cd627b6ec7201e274e213340959a8283ae9544405395e7d504e57b719661b",
-      "code_lines": 174,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "37bf80cc39e83874f62b3d1f7283bea89a42115c19c187c18fde1257f0477f19",
-    "lakefile.toml": "302295868cb7a60b73a7a84d700c623910b6f0068ed86d1b567fb5d2bc274e5a"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "FloorCFQuadraticOrders.sanity_obliqueInv_pos",
-      "FloorCFQuadraticOrders.rectTerminates_of_real_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_rectNorm_pos",
-      "FloorCFQuadraticOrders.sanity_rectOrbit_pos",
-      "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous",
-      "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_rectTailStep_pos",
-      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_neg",
-      "FloorCFQuadraticOrders.sanity_rectStep_ne_none",
-      "FloorCFQuadraticOrders.sanity_rectInv_pos",
-      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_pos",
-      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_pos",
-      "FloorCFQuadraticOrders.sanity_rectStep_pos",
-      "FloorCFQuadraticOrders.sanity_rectOrbit_neg",
-      "FloorCFQuadraticOrders.sanity_parabolicPoint_neg",
-      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_pos",
-      "FloorCFQuadraticOrders.sanity_rectStep_neg",
-      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_pos",
-      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_rectToComplex_pos",
-      "FloorCFQuadraticOrders.sanity_obliqueNorm_neg",
-      "FloorCFQuadraticOrders.sanity_rectRepelPoint_neg",
-      "FloorCFQuadraticOrders.sanity_rectAttractPoint_pos",
-      "FloorCFQuadraticOrders.rect_eventually_constant_digit_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_rectFrac_pos",
-      "FloorCFQuadraticOrders.sanity_obliqueFloor_neg",
-      "FloorCFQuadraticOrders.sanity_rectInv_neg",
-      "FloorCFQuadraticOrders.sanity_rectOrbit_ne_none",
-      "FloorCFQuadraticOrders.sanity_rectRepelPoint_pos",
-      "FloorCFQuadraticOrders.sanity_obliqueStep_neg",
-      "FloorCFQuadraticOrders.sanity_rectFloor_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueOrbit_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueOrbit_pos",
-      "FloorCFQuadraticOrders.sanity_RectTerminates_pos",
-      "FloorCFQuadraticOrders.sanity_rectTailStep_neg",
-      "FloorCFQuadraticOrders.sanity_rectAttractPoint_neg",
-      "FloorCFQuadraticOrders.sanity_RectTerminates_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueToComplex_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueInv_neg",
-      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep_nonvacuous",
-      "FloorCFQuadraticOrders.rect_hyperbolic_convergence_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_rectNorm_neg",
-      "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
-      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_obliqueNorm_pos",
-      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueFloor_pos",
-      "FloorCFQuadraticOrders.sanity_rectFloor_pos",
-      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueOrbit_ne_none",
-      "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
-      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness_nonvacuous",
-      "FloorCFQuadraticOrders.rectToComplex_rectStep_nonvacuous",
-      "FloorCFQuadraticOrders.sanity_rectToComplex_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueToComplex_pos",
-      "FloorCFQuadraticOrders.sanity_obliqueFrac_pos",
-      "FloorCFQuadraticOrders.sanity_RectInfinite_pos",
-      "FloorCFQuadraticOrders.sanity_obliqueStep_pos",
-      "FloorCFQuadraticOrders.sanity_parabolicPoint_pos",
-      "FloorCFQuadraticOrders.sanity_obliqueFrac_neg",
-      "FloorCFQuadraticOrders.sanity_obliqueStep_ne_none",
-      "FloorCFQuadraticOrders.sanity_rectFrac_neg",
-      "FloorCFQuadraticOrders.sanity_RectInfinite_neg",
-      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_neg"
-    ],
-    "nonvacuous_witnesses": 11,
-    "positive_tests": 25,
-    "negative_tests": 22,
-    "errors": []
-  },
-  "declarations_verified": 172,
-  "axioms_stdout_sha256": "034953e418224121fa93ab8e6dddecdfe7657d73f134c35a5e3cf7438f221dcf",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1271,9 +670,10 @@
       "FloorCFQuadraticOrders.rectOrbit_add.match_1 (FloorCFQuadraticOrders.RectDescent)"
     ],
     "custom_definition_count": 22,
-    "spec_comparator_checked": 57,
+    "spec_comparator_checked": 71,
     "spec_comparator_theorems_checked": 15,
-    "spec_comparator_definitions_checked": 42,
+    "spec_comparator_definitions_checked": 56,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -2767,5 +2167,605 @@
         "FloorCFQuadraticOrders.sanity_rectToComplex_neg"
       ]
     }
+  },
+  "target": "FloorCFQuadraticOrders",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "FloorCFQuadraticOrders/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "d4c9901807a3e4b400ab509ba7f4d9dbd0b57481ebe67065e53b00d382de9de5",
+  "per_file_sha256": {
+    "FloorCFQuadraticOrders.lean": "cc0ead240647d23d776f3799734980c6c5425da856d392439331e0ab47bacbd1",
+    "FloorCFQuadraticOrders/ComplexEmbedding.lean": "b5e77bf00b2ca51532f6a643262116d45079a5348fa86d10b78ccb07abf5dc89",
+    "FloorCFQuadraticOrders/Defs.lean": "428d8c990e7c85ddcfde609696ff3bb6154b114d270254a8eff87928c78dfdb6",
+    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": "069f7107779090a5d4265313e2c929115eea5069801e47541e5a674b2465f5cb",
+    "FloorCFQuadraticOrders/ObliqueDescent.lean": "3ebadf3ffe94bdc361c5ea9fd7dd2d9053d36c0b30152a7ba2ad5d577f98e7d9",
+    "FloorCFQuadraticOrders/RectDescent.lean": "0a3ef7c66f50b961e384bf695c35890277762d10c103835f5df27593946cae09",
+    "FloorCFQuadraticOrders/Sanity.lean": "07bc91ca2565f4fd208d88947af7fdf7f1911b777de085b5634585769484b85b",
+    "FloorCFQuadraticOrders/Verify.lean": "a486bb29a4ca2005d14f5ad35993e780bf99dd281090ef0772ebaa661a930480"
+  },
+  "inputs_sha256": {
+    "FloorCFQuadraticOrders/Verify.lean": "a486bb29a4ca2005d14f5ad35993e780bf99dd281090ef0772ebaa661a930480",
+    "FloorCFQuadraticOrders.lean": "cc0ead240647d23d776f3799734980c6c5425da856d392439331e0ab47bacbd1",
+    "FloorCFQuadraticOrders/ComplexEmbedding.lean": "b5e77bf00b2ca51532f6a643262116d45079a5348fa86d10b78ccb07abf5dc89",
+    "FloorCFQuadraticOrders/Defs.lean": "428d8c990e7c85ddcfde609696ff3bb6154b114d270254a8eff87928c78dfdb6",
+    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": "069f7107779090a5d4265313e2c929115eea5069801e47541e5a674b2465f5cb",
+    "FloorCFQuadraticOrders/ObliqueDescent.lean": "3ebadf3ffe94bdc361c5ea9fd7dd2d9053d36c0b30152a7ba2ad5d577f98e7d9",
+    "FloorCFQuadraticOrders/RectDescent.lean": "0a3ef7c66f50b961e384bf695c35890277762d10c103835f5df27593946cae09",
+    "FloorCFQuadraticOrders/Sanity.lean": "07bc91ca2565f4fd208d88947af7fdf7f1911b777de085b5634585769484b85b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "37bf80cc39e83874f62b3d1f7283bea89a42115c19c187c18fde1257f0477f19"
+  },
+  "per_file_code_signatures": {
+    "FloorCFQuadraticOrders.lean": {
+      "code_sha256": "904a6c3452d9f6c08d9903bb7852cec06ffdd2f9060881e4330775288acf0399",
+      "code_lines": 7,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/ComplexEmbedding.lean": {
+      "code_sha256": "144cdb99548239b52a5aba65974dfdf4893505110c5b36e53ad5ed05facfda05",
+      "code_lines": 187,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/Defs.lean": {
+      "code_sha256": "420497c83e383a7dc9ed93ee9403a6a43f993e09dbdb5f8d6a69cd22c7ba3da9",
+      "code_lines": 70,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "mod_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/EllipticParabolicHyperbolic.lean": {
+      "code_sha256": "ad77222465ac6cc7a35447464f249541ddbe68ea0d4583879b62dcd46bb9573e",
+      "code_lines": 1700,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          168,
+          false,
+          "mod_doc"
+        ],
+        [
+          546,
+          false,
+          "decl_doc"
+        ],
+        [
+          569,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "mod_doc"
+        ],
+        [
+          1064,
+          false,
+          "decl_doc"
+        ],
+        [
+          1114,
+          false,
+          "decl_doc"
+        ],
+        [
+          1300,
+          false,
+          "decl_doc"
+        ],
+        [
+          1371,
+          false,
+          "mod_doc"
+        ],
+        [
+          1454,
+          false,
+          "decl_doc"
+        ],
+        [
+          1500,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/ObliqueDescent.lean": {
+      "code_sha256": "293d607f2b328b8ba7624746c9483886834304f91ee0719e0b2272bec2d775d6",
+      "code_lines": 817,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "mod_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "mod_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          681,
+          false,
+          "mod_doc"
+        ],
+        [
+          681,
+          false,
+          "decl_doc"
+        ],
+        [
+          733,
+          false,
+          "mod_doc"
+        ],
+        [
+          733,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/RectDescent.lean": {
+      "code_sha256": "66382d71654214878df174a413122febb114d006368ae1b491b08da5cd33d8f7",
+      "code_lines": 608,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/Sanity.lean": {
+      "code_sha256": "7a9d44df8b6b2cd4b604fc267d6468452a600c2a1e96f7f46e77f54152aef23e",
+      "code_lines": 228,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "FloorCFQuadraticOrders/Verify.lean": {
+      "code_sha256": "439cd627b6ec7201e274e213340959a8283ae9544405395e7d504e57b719661b",
+      "code_lines": 174,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "37bf80cc39e83874f62b3d1f7283bea89a42115c19c187c18fde1257f0477f19",
+    "lakefile.toml": "302295868cb7a60b73a7a84d700c623910b6f0068ed86d1b567fb5d2bc274e5a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "FloorCFQuadraticOrders.sanity_obliqueInv_pos",
+      "FloorCFQuadraticOrders.rectTerminates_of_real_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectNorm_pos",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_pos",
+      "FloorCFQuadraticOrders.oblique_d7_universal_termination_nonvacuous",
+      "FloorCFQuadraticOrders.oblique_d3_universal_termination_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectTailStep_pos",
+      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_neg",
+      "FloorCFQuadraticOrders.sanity_rectStep_ne_none",
+      "FloorCFQuadraticOrders.sanity_rectInv_pos",
+      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_pos",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_pos",
+      "FloorCFQuadraticOrders.sanity_rectStep_pos",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_neg",
+      "FloorCFQuadraticOrders.sanity_parabolicPoint_neg",
+      "FloorCFQuadraticOrders.rect_parabolic_half_strip_invariant_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_pos",
+      "FloorCFQuadraticOrders.sanity_rectStep_neg",
+      "FloorCFQuadraticOrders.sanity_ObliqueInfinite_pos",
+      "FloorCFQuadraticOrders.rect_parabolic_d4_dichotomy_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectToComplex_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueNorm_neg",
+      "FloorCFQuadraticOrders.sanity_rectRepelPoint_neg",
+      "FloorCFQuadraticOrders.sanity_rectAttractPoint_pos",
+      "FloorCFQuadraticOrders.rect_eventually_constant_digit_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectFrac_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueFloor_neg",
+      "FloorCFQuadraticOrders.sanity_rectInv_neg",
+      "FloorCFQuadraticOrders.sanity_rectOrbit_ne_none",
+      "FloorCFQuadraticOrders.sanity_rectRepelPoint_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_neg",
+      "FloorCFQuadraticOrders.sanity_rectFloor_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_pos",
+      "FloorCFQuadraticOrders.sanity_RectTerminates_pos",
+      "FloorCFQuadraticOrders.sanity_rectTailStep_neg",
+      "FloorCFQuadraticOrders.sanity_rectAttractPoint_neg",
+      "FloorCFQuadraticOrders.sanity_RectTerminates_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueToComplex_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueInv_neg",
+      "FloorCFQuadraticOrders.obliqueToComplex_obliqueStep_nonvacuous",
+      "FloorCFQuadraticOrders.rect_hyperbolic_convergence_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectNorm_neg",
+      "FloorCFQuadraticOrders.rect_elliptic_mobius_period_nonvacuous",
+      "FloorCFQuadraticOrders.rect_hyperbolic_strip_invariant_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_obliqueNorm_pos",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqObliqueElem_decEq_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueFloor_pos",
+      "FloorCFQuadraticOrders.sanity_rectFloor_pos",
+      "FloorCFQuadraticOrders.sanity_instDecidableEqRectElem_decEq_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueOrbit_ne_none",
+      "FloorCFQuadraticOrders.rect_elliptic_classification_nonvacuous",
+      "FloorCFQuadraticOrders.rect_parabolic_linear_denom_witness_nonvacuous",
+      "FloorCFQuadraticOrders.rectToComplex_rectStep_nonvacuous",
+      "FloorCFQuadraticOrders.sanity_rectToComplex_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueToComplex_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueFrac_pos",
+      "FloorCFQuadraticOrders.sanity_RectInfinite_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_pos",
+      "FloorCFQuadraticOrders.sanity_parabolicPoint_pos",
+      "FloorCFQuadraticOrders.sanity_obliqueFrac_neg",
+      "FloorCFQuadraticOrders.sanity_obliqueStep_ne_none",
+      "FloorCFQuadraticOrders.sanity_rectFrac_neg",
+      "FloorCFQuadraticOrders.sanity_RectInfinite_neg",
+      "FloorCFQuadraticOrders.sanity_ObliqueTerminates_neg"
+    ],
+    "nonvacuous_witnesses": 11,
+    "positive_tests": 25,
+    "negative_tests": 22,
+    "errors": []
   }
 }

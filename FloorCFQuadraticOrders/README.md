@@ -11,7 +11,8 @@ Generated and checked by AI systems. No human mathematician has yet refereed the
 - `EllipticParabolicHyperbolic.lean`: Exact classification for `d = 1, 2, 3` (elliptic periods
   `3, 4, 6` and infinite disjoint cycle families), `d = 4` (parabolic trichotomy, invariant
   half-strip, explicit tail, and linear-denominator witness), and `d ≥ 5` (hyperbolic invariant
-  strip, non-rationality of fixed points, and convergence to `z* = i (√(d - 4) - √d) / 2`).
+  strip, non-rationality of fixed points, and convergence of every infinite orbit to
+  `z* = i (√(d - 4) - √d) / 2`).
 - `ObliqueDescent.lean`: Piecewise integer potential universal termination for discriminant `-7`,
   strict norm-descent universal termination for discriminant `-3`, and explicit 6-cycle sharpness
   witness for discriminant `-11`.

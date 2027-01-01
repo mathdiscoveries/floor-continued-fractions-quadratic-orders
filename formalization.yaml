@@ -39,8 +39,10 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      Original formalization establishing 7 main theorems, 7 supporting
-      propositions, and 1 lemma (15 compared declarations) in Lean 4 + Mathlib on
+      Companion paper, edition of December 28, 2026. The 15 compared
+      declarations formalize its Theorems 4, 6, 9, 12, 13, 14, and 15 (the 7
+      main theorems), its Propositions 1, 2, 5, 7, 8, 10, and 11 (the 7
+      supporting propositions), and its Lemma 3, on
       coordinate-floor continued fractions over rectangular imaginary quadratic
       orders Z[sqrt(-d)] (d >= 1) and oblique half-integral orders
       Z[(-1 + sqrt(-(4c - 1)))/2] (c = 1, 2, 3). AI systems generated and
@@ -57,7 +59,8 @@ sources:
     author_endorsement: n/a
     note: >-
       Classical nearest-integer complex continued fractions over Gaussian
-      integers (bibliographic record verified via Crossref).
+      integers (bibliographic record verified via Crossref; the original
+      was not read).
   - title: "Continued fractions for complex numbers and values of binary quadratic forms"
     authors:
       - "S. G. Dani"
@@ -131,7 +134,7 @@ sources:
     location: "https://arxiv.org/abs/1908.00121"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "Background prior-work reference surfaced in litsearch. Read in full in the prior-work search of 2026-12-25; not used in the Lean development."
   - title: "Finite partitions for several complex continued fraction algorithms"
     authors:
       - "Adam Abrams"
@@ -140,7 +143,7 @@ sources:
     location: "https://arxiv.org/abs/1911.01999"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "Background prior-work reference surfaced in litsearch. Read in part, including sections 2.1 and 4.6; not used in the Lean development."
   - title: "Convergence of improper Iwasawa Continued Fractions"
     authors:
       - "Anton Lukyanenko"
@@ -150,7 +153,7 @@ sources:
     location: "https://arxiv.org/abs/2205.12801"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "Background prior-work reference surfaced in litsearch. Read in part, including Theorems 1.2 and 1.3; not used in the Lean development."
   - title: "Borel--Bernstein, Hirst-type, and Legendre-type Theorems for Complex Continued Fractions over Imaginary Quadratic Fields"
     authors:
       - "Kangrae Park"
@@ -159,7 +162,7 @@ sources:
     location: "https://arxiv.org/abs/2604.15293"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "Background prior-work reference surfaced in litsearch. Read in part, pp. 2 and 4; not used in the Lean development."
   - title: "Division algorithms for norm-Euclidean imaginary quadratic fields"
     authors:
       - "François Morain"
@@ -168,7 +171,7 @@ sources:
     location: "https://arxiv.org/abs/2604.19213"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "Background prior-work reference surfaced in litsearch. Abstract read; not used in the Lean development."
 
 related_formalizations: []
 
@@ -258,7 +261,7 @@ alignment:
     - name: "rect_hyperbolic_strip_invariant"
       informal: "Independent invariant trap strip 0 <= s < 1, -1/2 <= t < 0 for d >= 5."
     - name: "rect_hyperbolic_convergence"
-      informal: "Non-rationality of fixed points, non-periodicity, and complex convergence to z* = i(sqrt(d - 4) - sqrt(d))/2 for d >= 5."
+      informal: "For every d >= 5, the constant-digit Mobius map M_d(z) = 1 / (z + sqrt(-d)) has no fixed point in Q(sqrt(-d)), and every expansion either terminates or eventually produces only the constant digit -sqrt(-d), with pairwise distinct iterates converging in C to z* = i(sqrt(d - 4) - sqrt(d))/2."
     - name: "oblique_d7_universal_termination"
       informal: "Universal termination for the oblique floor continued fraction over Z[(-1 + sqrt(-7))/2]."
     - name: "oblique_d3_universal_termination"

@@ -27,7 +27,7 @@ design.
    - `rect_parabolic_d4_dichotomy` (`d = 4` trichotomy: termination, fixed point `-i`, or
      explicit non-repeating tail `z_{K+n} = -i + 1 / (u - n i) → -i`).
    - `rect_hyperbolic_convergence` (`d ≥ 5` non-rationality of fixed points, pairwise distinct
-     tail iterates, and convergence in `ℂ` to `z* = i (√(d - 4) - √d) / 2`).
+     tail iterates, and convergence of every infinite orbit in `ℂ` to `z* = i (√(d - 4) - √d) / 2`).
 3. **Oblique Half-Integral Orders (`ObliqueDescent.lean`):**
    - `oblique_d7_universal_termination`: universal termination in `ℤ[(-1 + √(-7)) / 2]` (`c = 2`).
    - `oblique_d3_universal_termination`: universal termination in `ℤ[(-1 + √(-3)) / 2]` (`c = 1`).
@@ -46,17 +46,17 @@ design.
 
 ## Prior Work
 
-- **A. Hurwitz (1887)**, *Über die Entwicklung complexer Grössen in Kettenbrüche*, *Acta Math.* 11, 187–200, `doi:10.1007/BF02612324` (bibliographic record verified via Crossref): classical nearest-integer complex continued fractions over Gaussian integers.
+- **A. Hurwitz (1887)**, *Über die Entwicklung complexer Grössen in Kettenbrüche*, *Acta Math.* 11, 187–200, `doi:10.1007/BF02612324` (bibliographic record verified via Crossref; the original was not read): classical nearest-integer complex continued fractions over Gaussian integers.
 - **S. G. Dani and A. Nogueira (2014)**, *Continued fractions for complex numbers and values of binary quadratic forms*, *Trans. Amer. Math. Soc.* 366(7), 3553–3583, `doi:10.1090/S0002-9947-2014-06003-0`, `arXiv:1102.3754` (read in full): systematic study of complex continued fraction algorithms and convergence properties.
 - **C. Kalle, F. M. Sélley, and J. M. Thuswaldner (2025)**, *A finiteness condition for complex continued fraction algorithms*, *Proc. Amer. Math. Soc.*, `doi:10.1090/proc/17380`, `arXiv:2406.18689` (read in full): finiteness criteria for complex continued fraction maps over imaginary quadratic fields.
 - **H. Nakada, R. Natsui, and M. Toyosumi (2025)**, *On continued fraction maps associated with a submodule of $\mathcal{O}(\sqrt{-3})$*, `arXiv:2503.16077` (read in full): complex continued fraction maps on Eisenstein-integer submodules.
 - **C. O'Sullivan (2025)**, *Integer continued fractions for complex numbers*, `arXiv:2508.15078` (abstract read): complex integer continued fractions from the Lagrange–Gauss algorithm; related work, not used in the Lean development.
 - **I. Short, M. Stanier, M. van Son, and A. Zabolotskii (2026)**, *Optimal local convergence criteria for integer and Gaussian integer continued fractions*, `arXiv:2608.13199` (abstract read): local convergence criteria; related work, not used in the Lean development.
-- Daniel E. Martin, "Continued fractions over non-Euclidean imaginary quadratic rings" ([arXiv:1908.00121](https://arxiv.org/abs/1908.00121)).
-- Adam Abrams, "Finite partitions for several complex continued fraction algorithms" ([arXiv:1911.01999](https://arxiv.org/abs/1911.01999)).
-- Anton Lukyanenko, Joseph Vandehey, "Convergence of improper Iwasawa Continued Fractions" ([arXiv:2205.12801](https://arxiv.org/abs/2205.12801)).
-- Kangrae Park, "Borel--Bernstein, Hirst-type, and Legendre-type Theorems for Complex Continued Fractions over Imaginary Quadratic Fields" ([arXiv:2604.15293](https://arxiv.org/abs/2604.15293)).
-- François Morain, "Division algorithms for norm-Euclidean imaginary quadratic fields" ([arXiv:2604.19213](https://arxiv.org/abs/2604.19213)).
+- Daniel E. Martin, "Continued fractions over non-Euclidean imaginary quadratic rings" ([arXiv:1908.00121](https://arxiv.org/abs/1908.00121)) (read in full in the prior-work search of 2026-12-25): related work, not used in the Lean development.
+- Adam Abrams, "Finite partitions for several complex continued fraction algorithms" ([arXiv:1911.01999](https://arxiv.org/abs/1911.01999)) (read in part, including sections 2.1 and 4.6): related work, not used in the Lean development.
+- Anton Lukyanenko, Joseph Vandehey, "Convergence of improper Iwasawa Continued Fractions" ([arXiv:2205.12801](https://arxiv.org/abs/2205.12801)) (read in part, including Theorems 1.2 and 1.3): related work, not used in the Lean development.
+- Kangrae Park, "Borel--Bernstein, Hirst-type, and Legendre-type Theorems for Complex Continued Fractions over Imaginary Quadratic Fields" ([arXiv:2604.15293](https://arxiv.org/abs/2604.15293)) (read in part, pp. 2 and 4): related work, not used in the Lean development.
+- François Morain, "Division algorithms for norm-Euclidean imaginary quadratic fields" ([arXiv:2604.19213](https://arxiv.org/abs/2604.19213)) (abstract read): related work, not used in the Lean development.
 
 ## Verification
 
